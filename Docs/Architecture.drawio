@@ -1,0 +1,1415 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" type="device">
+  <diagram id="overview" name="Overview">
+    <mxGraphModel pageWidth="1680" pageHeight="960" grid="0" page="1" background="#111016" adaptiveColors="none" dx="0" dy="0" gridSize="8" guides="1" tooltips="1" connect="1" arrows="1">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="Boundaries" value="Boundaries" parent="0" />
+        <mxCell id="Connections" value="Connections" parent="0" />
+        <mxCell id="Nodes" value="Nodes" parent="0" />
+        <mxCell id="Navigation" value="Navigation" parent="0" />
+        <object id="title" label="Python Projects (19664b0d55c1)   /   System Overview" tooltip="Source README.md:1-20 at 19664b0d55c1 and all four Python scripts in shikyo13/python-projects @ 19664b0d55c1">
+          <mxCell parent="Navigation" vertex="1" style="rounded=0;align=left;whiteSpace=wrap;html=0;verticalAlign=middle;spacing=2;fillColor=none;strokeColor=none;fontFamily=Segoe UI,Arial,sans-serif;fontStyle=1;fontSize=22;fontColor=#F5F3FA;">
+            <mxGeometry x="36" y="18" width="1420" height="40" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="caption" label="Four independent Python 3.6+ console scripts with zero shared imports; click the script cards, runtime, or library to open detail views" tooltip="Source README.md:1-20 at 19664b0d55c1 and all four Python scripts in shikyo13/python-projects @ 19664b0d55c1">
+          <mxCell parent="Navigation" vertex="1" style="rounded=0;align=left;whiteSpace=wrap;html=0;verticalAlign=middle;spacing=2;fillColor=none;strokeColor=none;fontFamily=Segoe UI,Arial,sans-serif;fontStyle=0;fontSize=12.5;fontColor=#ADA6BF;">
+            <mxGeometry x="36" y="58" width="1420" height="30" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="b_host" label="&lt;b style='font-size:12px;color:#9E96B8'&gt;Console Host (Local Machine)&lt;/b&gt;" tooltip="Source README.md:14-20 (19664b0d55c1): Operator launches each script directly in a local terminal with no daemon or network services.">
+          <mxCell parent="Boundaries" vertex="1" style="rounded=1;dashed=1;dashPattern=8 5;whiteSpace=wrap;html=1;container=1;collapsible=0;align=left;verticalAlign=top;spacingLeft=12;spacingRight=12;spacingTop=8;fillColor=#171520;strokeColor=#322E44;strokeWidth=1.5;fontFamily=Segoe UI,Arial,sans-serif;fontSize=12;fontColor=#9E96B8;absoluteArcSize=1;arcSize=24;">
+            <mxGeometry x="36" y="104" width="316" height="648" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="b_repo" label="&lt;b style='font-size:12px;color:#9E96B8'&gt;Repository: python-projects @ 19664b0d55c1 (4 Independent Scripts, 0 Shared Imports)&lt;/b&gt;" tooltip="calc/calc.py, weight-conversion/Converter.py, slot-machine/slotmachine.py, folder-cleanup/cleanup.py share no modules or state.">
+          <mxCell parent="Boundaries" vertex="1" style="rounded=1;dashed=1;dashPattern=8 5;whiteSpace=wrap;html=1;container=1;collapsible=0;align=left;verticalAlign=top;spacingLeft=12;spacingRight=12;spacingTop=8;fillColor=#171520;strokeColor=#322E44;strokeWidth=1.5;fontFamily=Segoe UI,Arial,sans-serif;fontSize=12;fontColor=#9E96B8;absoluteArcSize=1;arcSize=24;">
+            <mxGeometry x="444" y="104" width="712" height="648" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="b_ext" label="&lt;b style='font-size:12px;color:#9E96B8'&gt;External Context, Stdlib &amp;amp; Disk&lt;/b&gt;" tooltip="Standard library dependencies (random, os), local filesystem mutated by cleanup.py, and archived-source blob comparison.">
+          <mxCell parent="Boundaries" vertex="1" style="rounded=1;dashed=1;dashPattern=8 5;whiteSpace=wrap;html=1;container=1;collapsible=0;align=left;verticalAlign=top;spacingLeft=12;spacingRight=12;spacingTop=8;fillColor=#171520;strokeColor=#322E44;strokeWidth=1.5;fontFamily=Segoe UI,Arial,sans-serif;fontSize=12;fontColor=#9E96B8;absoluteArcSize=1;arcSize=24;">
+            <mxGeometry x="1296" y="104" width="348" height="648" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="op_user" label="&lt;span style='font-size:10px;font-weight:700;color:#E3B341;letter-spacing:0.4px'&gt;TRIGGER&lt;/span&gt;&lt;br/&gt;&lt;b style='font-size:13px;color:#F5F3FA'&gt;Console Operator&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:11.5px;color:#C9D6E3'&gt;Manual CLI launch per script&lt;br/&gt;Interactive stdin / stdout prompts&lt;br/&gt;No CLI flags, config, or env vars&lt;/span&gt;&lt;br/&gt;&lt;span style='font-size:10.5px;color:#FCD34D;font-family:Consolas,monospace'&gt;source README.md:14-20 @ 19664b0d55c1&lt;/span&gt;" tooltip="Source README.md:14-20 (19664b0d55c1): Operator runs python &lt;script_name&gt;.py; all scripts use interactive stdin and stdout only.">
+          <mxCell parent="Nodes" vertex="1" style="shape=hexagon;perimeter=hexagonPerimeter2;fixedSize=1;size=18;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=6;fillColor=#1F1E26;strokeColor=#7E7A91;strokeWidth=1.6;fontFamily=Segoe UI,Arial,sans-serif;fontSize=12;fontColor=#ECEAF5;">
+            <mxGeometry x="48" y="160" width="292" height="174" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="py_rt" label="&lt;span style='font-size:10px;font-weight:700;color:#E3B341;letter-spacing:0.4px'&gt;EXECUTION HOST&lt;/span&gt;&lt;br/&gt;&lt;b style='font-size:13px;color:#F5F3FA'&gt;Python 3.6+ Runtime&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:11.5px;color:#C9D6E3'&gt;Single process, single thread&lt;br/&gt;Requires f-strings &amp;amp; random.choices&lt;br/&gt;Zero third-party packages&lt;br/&gt;Click -&amp;gt; Dependencies &amp;amp; Failures&lt;/span&gt;&lt;br/&gt;&lt;span style='font-size:10.5px;color:#FCD34D;font-family:Consolas,monospace'&gt;slot-machine/slotmachine.py:1,33&lt;/span&gt;" tooltip="slot-machine/slotmachine.py:1,33,83 and folder-cleanup/cleanup.py:37,49 require Python 3.6+ for f-strings and random.choices. Click to open Dependencies &amp; Failure Map." link="data:page/id,deps_failure">
+          <mxCell parent="Nodes" vertex="1" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=10;spacingTop=4;spacingBottom=4;fillColor=#221C35;strokeColor=#A78BFA;strokeWidth=1.6;fontFamily=Segoe UI,Arial,sans-serif;fontSize=12;fontColor=#F5F3FF;absoluteArcSize=1;arcSize=16;">
+            <mxGeometry x="48" y="404" width="292" height="168" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="card_calc" label="&lt;span style='font-size:10px;font-weight:700;color:#E3B341;letter-spacing:0.4px'&gt;PURE CONSOLE  |  CLICK -&amp;gt; DECISIONS&lt;/span&gt;&lt;br/&gt;&lt;b style='font-size:13px;color:#F5F3FA'&gt;Calculator  (calc/calc.py)&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:11.5px;color:#C9D6E3'&gt;Single-run float arithmetic (+, -, *, /) with zero-division guard&lt;br/&gt;No __main__ guard: importing executes prompts immediately&lt;/span&gt;&lt;br/&gt;&lt;span style='font-size:10.5px;color:#FCD34D;font-family:Consolas,monospace'&gt;calc/calc.py:1-30  |  calc/README.md:1-2&lt;/span&gt;" tooltip="calc/calc.py:1-30: Reads first float, literal operator, second float; prints Result or error and exits. Click to open Calc &amp; Converter Decisions." link="data:page/id,calc_conv_dec">
+          <mxCell parent="Nodes" vertex="1" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=10;spacingTop=4;spacingBottom=4;fillColor=#2B2114;strokeColor=#F59E0B;strokeWidth=1.6;fontFamily=Segoe UI,Arial,sans-serif;fontSize=12;fontColor=#FFFBEB;absoluteArcSize=1;arcSize=16;">
+            <mxGeometry x="470" y="144" width="660" height="126" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="card_conv" label="&lt;span style='font-size:10px;font-weight:700;color:#E3B341;letter-spacing:0.4px'&gt;PURE CONSOLE  |  CLICK -&amp;gt; DECISIONS&lt;/span&gt;&lt;br/&gt;&lt;b style='font-size:13px;color:#F5F3FA'&gt;Weight Converter  (weight-conversion/Converter.py)&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:11.5px;color:#C9D6E3'&gt;Single-run Kg/Lbs conversion using 2.2 factor; catch-all else assumes Lbs&lt;br/&gt;No __main__ guard: importing executes prompts immediately&lt;/span&gt;&lt;br/&gt;&lt;span style='font-size:10.5px;color:#FCD34D;font-family:Consolas,monospace'&gt;weight-conversion/Converter.py:1-9&lt;/span&gt;" tooltip="weight-conversion/Converter.py:1-9: Branches on unit.upper() == 'K' (* 2.2 vs / 2.2); unknown units silently divide by 2.2. Click to open Calc &amp; Converter Decisions." link="data:page/id,calc_conv_dec">
+          <mxCell parent="Nodes" vertex="1" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=10;spacingTop=4;spacingBottom=4;fillColor=#2B2114;strokeColor=#F59E0B;strokeWidth=1.6;fontFamily=Segoe UI,Arial,sans-serif;fontSize=12;fontColor=#FFFBEB;absoluteArcSize=1;arcSize=16;">
+            <mxGeometry x="470" y="290" width="660" height="126" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="card_slot" label="&lt;span style='font-size:10px;font-weight:700;color:#E3B341;letter-spacing:0.4px'&gt;STATEFUL LOOP  |  CLICK -&amp;gt; STATE FLOW&lt;/span&gt;&lt;br/&gt;&lt;b style='font-size:13px;color:#F5F3FA'&gt;Terminal Slot Machine  (slot-machine/slotmachine.py)&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:11.5px;color:#C9D6E3'&gt;Stateful in-memory balance, 3x3 weighted draws (A:2 B:4 C:6 D:8), payouts 5x/4x/3x/2x&lt;br/&gt;Unconditional main() at :134; no-exit retry trap when balance &amp;lt; lines&lt;/span&gt;&lt;br/&gt;&lt;span style='font-size:10.5px;color:#FCD34D;font-family:Consolas,monospace'&gt;slot-machine/slotmachine.py:1-134  (main, spin, checkwinnings, getslotspin)&lt;/span&gt;" tooltip="slot-machine/slotmachine.py:1-134: Interactive 3x3 slot game with deposit, line/bet loops, and no-affordable-exit retry when balance &lt; lines. Click to open Slot Machine Flow." link="data:page/id,slot_flow">
+          <mxCell parent="Nodes" vertex="1" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=10;spacingTop=4;spacingBottom=4;fillColor=#172536;strokeColor=#60A5FA;strokeWidth=1.6;fontFamily=Segoe UI,Arial,sans-serif;fontSize=12;fontColor=#EFF6FF;absoluteArcSize=1;arcSize=16;">
+            <mxGeometry x="470" y="436" width="660" height="134" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="card_cleanup" label="&lt;span style='font-size:10px;font-weight:700;color:#E3B341;letter-spacing:0.4px'&gt;DESTRUCTIVE DISK I/O  |  __main__ GUARDED  |  CLICK -&amp;gt; SEQUENCE&lt;/span&gt;&lt;br/&gt;&lt;b style='font-size:13px;color:#F5F3FA'&gt;Recursive File Remover  (folder-cleanup/cleanup.py)&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:11.5px;color:#C9D6E3'&gt;Permanently deletes unmatched files via os.remove (8 lowercase extensions only)&lt;br/&gt;WARNING: source README.md:12 @ 19664b0d55c1 mislabels it as a file organizer&lt;/span&gt;&lt;br/&gt;&lt;span style='font-size:10.5px;color:#FCD34D;font-family:Consolas,monospace'&gt;folder-cleanup/cleanup.py:1-60  (main, clean_folder, remove_files)&lt;/span&gt;" tooltip="folder-cleanup/cleanup.py:1-60: Walks directory recursively and permanently unlinks files not ending in 8 lowercase extensions after 'yes' confirmation. Click to open Folder Cleanup Sequence." link="data:page/id,cleanup_seq">
+          <mxCell parent="Nodes" vertex="1" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=10;spacingTop=4;spacingBottom=4;fillColor=#3B1820;strokeColor=#FB7185;strokeWidth=1.6;fontFamily=Segoe UI,Arial,sans-serif;fontSize=12;fontColor=#FFF1F2;absoluteArcSize=1;arcSize=16;">
+            <mxGeometry x="470" y="590" width="660" height="142" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="archive_repos" label="&lt;span style='font-size:10px;font-weight:700;color:#E3B341;letter-spacing:0.4px'&gt;PROVENANCE (ALL 4 SCRIPTS)&lt;/span&gt;&lt;br/&gt;&lt;b style='font-size:13px;color:#F5F3FA'&gt;Archived-Source Comparison&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:11.5px;color:#C9D6E3'&gt;Archive commits vs git hash-object blobs:&lt;br/&gt;Calc: acca5b17 | blob 583b51c452f4&lt;br/&gt;Slots: 13ee6b08 | blob 2c74caa7b1b6&lt;br/&gt;Converter: a89f949a | blob 6bc69b6f9d74&lt;br/&gt;Cleanup: b6e991f8 | blob 5432604059a5&lt;/span&gt;&lt;br/&gt;&lt;span style='font-size:10.5px;color:#FCD34D;font-family:Consolas,monospace'&gt;4 script blobs @ 19664b0d55c1&lt;/span&gt;" tooltip="Archived-source blob comparison (git hash-object --no-filters) against standalone archive commits: Calc commit acca5b17 (blob 583b51c452f4), SlotMachine commit 13ee6b08 (blob 2c74caa7b1b6), Weight-Conversion commit a89f949a (blob 6bc69b6f9d74), Folder-Cleanup commit b6e991f8 (blob 5432604059a5). Original README.md:9-12 lists descriptions only without archive hashes.">
+          <mxCell parent="Nodes" vertex="1" style="shape=folder;tabWidth=48;tabHeight=14;tabPosition=left;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=10;spacingRight=10;spacingTop=20;spacingBottom=6;fillColor=#1F1E26;strokeColor=#7E7A91;strokeWidth=1.6;fontFamily=Segoe UI,Arial,sans-serif;fontSize=12;fontColor=#ECEAF5;">
+            <mxGeometry x="1316" y="136" width="308" height="196" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="stdlib_box" label="&lt;span style='font-size:10px;font-weight:700;color:#E3B341;letter-spacing:0.4px'&gt;CLICK -&amp;gt; DEPENDENCIES&lt;/span&gt;&lt;br/&gt;&lt;b style='font-size:13px;color:#F5F3FA'&gt;Python Stdlib Modules&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:11.5px;color:#C9D6E3'&gt;random.choices (slotmachine.py:1,33)&lt;br/&gt;os.walk / isdir / getsize / remove&lt;br/&gt;Unused: shutil, Path (cleanup.py:2-3)&lt;/span&gt;&lt;br/&gt;&lt;span style='font-size:10.5px;color:#FCD34D;font-family:Consolas,monospace'&gt;folder-cleanup/cleanup.py:1-3&lt;/span&gt;" tooltip="slot-machine/slotmachine.py:1 and folder-cleanup/cleanup.py:1-3: Only stdlib modules random and os are actively used; shutil and Path are unused imports." link="data:page/id,deps_failure">
+          <mxCell parent="Nodes" vertex="1" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=10;spacingTop=4;spacingBottom=4;fillColor=#221C35;strokeColor=#A78BFA;strokeWidth=1.6;fontFamily=Segoe UI,Arial,sans-serif;fontSize=12;fontColor=#F5F3FF;absoluteArcSize=1;arcSize=16;">
+            <mxGeometry x="1316" y="364" width="308" height="152" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="fs_disk" label="&lt;span style='font-size:10px;font-weight:700;color:#E3B341;letter-spacing:0.4px'&gt;PERSISTENT STORAGE&lt;/span&gt;&lt;br/&gt;&lt;b style='font-size:13px;color:#F5F3FA'&gt;Local Filesystem&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:11.5px;color:#C9D6E3'&gt;isdir() + recursive walk()&lt;br/&gt;getsize() byte sum (MiB display)&lt;br/&gt;Permanent os.remove() unlink&lt;br/&gt;No recycle bin, log, or rollback&lt;/span&gt;&lt;br/&gt;&lt;span style='font-size:10.5px;color:#FCD34D;font-family:Consolas,monospace'&gt;folder-cleanup/cleanup.py:17-28,36&lt;/span&gt;" tooltip="folder-cleanup/cleanup.py:17-28,36: Only script in the repository that reads or mutates persistent disk state; leaves empty directories behind.">
+          <mxCell parent="Nodes" vertex="1" style="shape=cylinder3;whiteSpace=wrap;boundedLbl=1;backgroundOutline=1;size=8;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=10;spacingRight=10;spacingTop=16;spacingBottom=16;fillColor=#162922;strokeColor=#34D399;strokeWidth=1.6;fontFamily=Segoe UI,Arial,sans-serif;fontSize=12;fontColor=#ECFDF5;">
+            <mxGeometry x="1316" y="554" width="308" height="180" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="e_op_rt" label="python &amp;lt;script&amp;gt;.py" tooltip="Source README.md:14-20 (19664b0d55c1): Operator invokes one script at a time via Python CLI.">
+          <mxCell parent="Connections" edge="1" source="op_user" target="py_rt" style="edgeStyle=orthogonalEdgeStyle;rounded=1;jettySize=auto;orthogonalLoop=1;exitX=0.5;exitY=1.0;exitDx=0;exitDy=0;entryX=0.5;entryY=0.0;entryDx=0;entryDy=0;startArrow=none;endArrow=block;endFill=1;endSize=8;strokeWidth=1.8;strokeColor=#A78BFA;html=1;fontFamily=Segoe UI,Arial,sans-serif;fontSize=11;fontStyle=1;fontColor=#A78BFA;labelBackgroundColor=#111016;">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="e_rt_calc" label="calc.py" tooltip="calc/calc.py:1-30: Executed at module top level on launch or import.">
+          <mxCell parent="Connections" edge="1" source="py_rt" target="card_calc" style="edgeStyle=orthogonalEdgeStyle;rounded=1;jettySize=auto;orthogonalLoop=1;exitX=1.0;exitY=0.2;exitDx=0;exitDy=0;entryX=0.0;entryY=0.5;entryDx=0;entryDy=0;startArrow=none;endArrow=block;endFill=1;endSize=8;strokeWidth=1.8;strokeColor=#F59E0B;html=1;fontFamily=Segoe UI,Arial,sans-serif;fontSize=11;fontStyle=1;fontColor=#F59E0B;labelBackgroundColor=#111016;">
+            <mxGeometry relative="1" as="geometry" x="0.6">
+              <Array as="points">
+                <mxPoint x="384" y="438" />
+                <mxPoint x="384" y="207" />
+              </Array>
+              <mxPoint x="0" y="-14" as="offset" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object id="e_rt_conv" label="Converter.py" tooltip="weight-conversion/Converter.py:1-9: Executed at module top level on launch or import.">
+          <mxCell parent="Connections" edge="1" source="py_rt" target="card_conv" style="edgeStyle=orthogonalEdgeStyle;rounded=1;jettySize=auto;orthogonalLoop=1;exitX=1.0;exitY=0.4;exitDx=0;exitDy=0;entryX=0.0;entryY=0.5;entryDx=0;entryDy=0;startArrow=none;endArrow=block;endFill=1;endSize=8;strokeWidth=1.8;strokeColor=#F59E0B;html=1;fontFamily=Segoe UI,Arial,sans-serif;fontSize=11;fontStyle=1;fontColor=#F59E0B;labelBackgroundColor=#111016;">
+            <mxGeometry relative="1" as="geometry" x="-0.55">
+              <Array as="points">
+                <mxPoint x="436" y="471" />
+                <mxPoint x="436" y="353" />
+              </Array>
+              <mxPoint x="0" y="-14" as="offset" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object id="e_rt_slot" label="slotmachine.py" tooltip="slot-machine/slotmachine.py:134: Calls main() unconditionally on launch or import.">
+          <mxCell parent="Connections" edge="1" source="py_rt" target="card_slot" style="edgeStyle=orthogonalEdgeStyle;rounded=1;jettySize=auto;orthogonalLoop=1;exitX=1.0;exitY=0.59;exitDx=0;exitDy=0;entryX=0.0;entryY=0.5;entryDx=0;entryDy=0;startArrow=none;endArrow=block;endFill=1;endSize=8;strokeWidth=1.8;strokeColor=#60A5FA;html=1;fontFamily=Segoe UI,Arial,sans-serif;fontSize=11;fontStyle=1;fontColor=#60A5FA;labelBackgroundColor=#111016;">
+            <mxGeometry relative="1" as="geometry" x="-0.02">
+              <mxPoint x="0" y="-14" as="offset" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object id="e_rt_clean" label="cleanup.py" tooltip="folder-cleanup/cleanup.py:59-60: Invokes main() only when __name__ == '__main__'.">
+          <mxCell parent="Connections" edge="1" source="py_rt" target="card_cleanup" style="edgeStyle=orthogonalEdgeStyle;rounded=1;jettySize=auto;orthogonalLoop=1;exitX=1.0;exitY=0.85;exitDx=0;exitDy=0;entryX=0.0;entryY=0.5;entryDx=0;entryDy=0;startArrow=none;endArrow=block;endFill=1;endSize=8;strokeWidth=1.8;strokeColor=#FB7185;html=1;fontFamily=Segoe UI,Arial,sans-serif;fontSize=11;fontStyle=1;fontColor=#FB7185;labelBackgroundColor=#111016;">
+            <mxGeometry relative="1" as="geometry" x="0.48">
+              <Array as="points">
+                <mxPoint x="384" y="547" />
+                <mxPoint x="384" y="661" />
+              </Array>
+              <mxPoint x="0" y="14" as="offset" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object id="e_repo_arch" label="4 matching blobs" tooltip="Archived-source blob comparison: all 4 Python scripts in 19664b0d55c1 match their standalone archived repository blobs (583b51c452f4, 2c74caa7b1b6, 6bc69b6f9d74, 5432604059a5).">
+          <mxCell parent="Connections" edge="1" source="b_repo" target="archive_repos" style="edgeStyle=orthogonalEdgeStyle;rounded=1;jettySize=auto;orthogonalLoop=1;exitX=1.0;exitY=0.2;exitDx=0;exitDy=0;entryX=0.0;entryY=0.5;entryDx=0;entryDy=0;startArrow=none;endArrow=block;endFill=1;endSize=8;dashed=1;dashPattern=6 4;strokeWidth=1.8;strokeColor=#9E96B8;html=1;fontFamily=Segoe UI,Arial,sans-serif;fontSize=11;fontStyle=1;fontColor=#9E96B8;labelBackgroundColor=#111016;">
+            <mxGeometry relative="1" as="geometry" x="-0.1">
+              <mxPoint x="0" y="-14" as="offset" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object id="e_slot_std" label="random.choices" tooltip="slot-machine/slotmachine.py:1,33: Imports random and calls random.choices for weighted 3x3 column draws.">
+          <mxCell parent="Connections" edge="1" source="card_slot" target="stdlib_box" style="edgeStyle=orthogonalEdgeStyle;rounded=1;jettySize=auto;orthogonalLoop=1;exitX=1.0;exitY=0.35;exitDx=0;exitDy=0;entryX=0.0;entryY=0.55;entryDx=0;entryDy=0;startArrow=none;endArrow=block;endFill=1;endSize=8;strokeWidth=1.8;strokeColor=#60A5FA;html=1;fontFamily=Segoe UI,Arial,sans-serif;fontSize=11;fontStyle=1;fontColor=#60A5FA;labelBackgroundColor=#111016;">
+            <mxGeometry relative="1" as="geometry" x="0.25">
+              <Array as="points">
+                <mxPoint x="1184" y="483" />
+                <mxPoint x="1184" y="448" />
+              </Array>
+              <mxPoint x="0" y="-14" as="offset" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object id="e_clean_std" label="os (+ unused)" tooltip="folder-cleanup/cleanup.py:1-3: Imports os (used) plus shutil and pathlib.Path (both unused).">
+          <mxCell parent="Connections" edge="1" source="card_cleanup" target="stdlib_box" style="edgeStyle=orthogonalEdgeStyle;rounded=1;jettySize=auto;orthogonalLoop=1;exitX=1.0;exitY=0.22;exitDx=0;exitDy=0;entryX=0.0;entryY=0.85;entryDx=0;entryDy=0;startArrow=none;endArrow=block;endFill=1;endSize=8;strokeWidth=1.8;strokeColor=#FBBF24;html=1;fontFamily=Segoe UI,Arial,sans-serif;fontSize=11;fontStyle=1;fontColor=#FBBF24;labelBackgroundColor=#111016;">
+            <mxGeometry relative="1" as="geometry" x="0.54">
+              <Array as="points">
+                <mxPoint x="1196" y="621" />
+                <mxPoint x="1196" y="493" />
+              </Array>
+              <mxPoint x="0" y="14" as="offset" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object id="e_clean_fs" label="walk / unlink" tooltip="folder-cleanup/cleanup.py:17-28,36: Reads directory tree and permanently unlinks unmatched files via os.remove.">
+          <mxCell parent="Connections" edge="1" source="card_cleanup" target="fs_disk" style="edgeStyle=orthogonalEdgeStyle;rounded=1;jettySize=auto;orthogonalLoop=1;exitX=1.0;exitY=0.62;exitDx=0;exitDy=0;entryX=0.0;entryY=0.69;entryDx=0;entryDy=0;startArrow=none;endArrow=block;endFill=1;endSize=8;strokeWidth=1.8;strokeColor=#FB7185;html=1;fontFamily=Segoe UI,Arial,sans-serif;fontSize=11;fontStyle=1;fontColor=#FB7185;labelBackgroundColor=#111016;">
+            <mxGeometry relative="1" as="geometry">
+              <mxPoint x="0" y="14" as="offset" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object id="leg_frame" label="&lt;b style='font-size:12px;color:#9E96B8'&gt;Legend: Shapes, Colors &amp;amp; Line Semantics (All 5 Tabs)&lt;/b&gt;" tooltip="Visual key matching every box shape, color, solid arrow, and dashed arrow across all 5 tabs in Architecture.drawio.">
+          <mxCell parent="Navigation" vertex="1" style="rounded=1;whiteSpace=wrap;html=1;container=1;collapsible=0;align=left;verticalAlign=top;spacingLeft=12;spacingRight=12;spacingTop=8;fillColor=#171520;strokeColor=#322E44;strokeWidth=1.5;fontFamily=Segoe UI,Arial,sans-serif;fontSize=12;fontColor=#9E96B8;absoluteArcSize=1;arcSize=16;">
+            <mxGeometry x="36" y="780" width="1608" height="148" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="leg_core" label="&lt;b style='font-size:11px;color:#F5F3FA'&gt;Pure Console Script&lt;/b&gt;" tooltip="Amber box: stateless interactive Python script">
+          <mxCell parent="Navigation" vertex="1" style="rounded=1;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=6;fillColor=#2B2114;strokeColor=#F59E0B;strokeWidth=1.6;fontFamily=Segoe UI,Arial,sans-serif;fontSize=12;fontColor=#FFFBEB;absoluteArcSize=1;arcSize=16;">
+            <mxGeometry x="52" y="822" width="174" height="48" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="leg_worker" label="&lt;b style='font-size:11px;color:#F5F3FA'&gt;Stateful / Loop&lt;/b&gt;" tooltip="Blue box: stateful interactive loop or stdlib service">
+          <mxCell parent="Navigation" vertex="1" style="rounded=1;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=6;fillColor=#172536;strokeColor=#60A5FA;strokeWidth=1.6;fontFamily=Segoe UI,Arial,sans-serif;fontSize=12;fontColor=#EFF6FF;absoluteArcSize=1;arcSize=16;">
+            <mxGeometry x="238" y="822" width="164" height="48" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="leg_danger" label="&lt;b style='font-size:11px;color:#F5F3FA'&gt;Destructive / Hazard&lt;/b&gt;" tooltip="Red box: permanent deletion, retry trap, or unhandled crash">
+          <mxCell parent="Navigation" vertex="1" style="rounded=1;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=6;fillColor=#3B1820;strokeColor=#FB7185;strokeWidth=1.6;fontFamily=Segoe UI,Arial,sans-serif;fontSize=12;fontColor=#FFF1F2;absoluteArcSize=1;arcSize=16;">
+            <mxGeometry x="414" y="822" width="176" height="48" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="leg_dec" label="&lt;b style='font-size:11px;color:#F5F3FA'&gt;Decision Gate&lt;/b&gt;" tooltip="Magenta diamond: single-predicate branch with labeled exits">
+          <mxCell parent="Navigation" vertex="1" style="shape=rhombus;perimeter=rhombusPerimeter;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=6;fillColor=#331E33;strokeColor=#E879F9;strokeWidth=1.6;fontFamily=Segoe UI,Arial,sans-serif;fontSize=12;fontColor=#FDF4FF;">
+            <mxGeometry x="602" y="816" width="148" height="60" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="leg_data" label="&lt;b style='font-size:11px;color:#F5F3FA'&gt;Filesystem / Data&lt;/b&gt;" tooltip="Green cylinder/document: persistent disk storage or constants table">
+          <mxCell parent="Navigation" vertex="1" style="shape=cylinder3;whiteSpace=wrap;boundedLbl=1;backgroundOutline=1;size=8;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=6;spacingTop=10;spacingBottom=6;fillColor=#162922;strokeColor=#34D399;strokeWidth=1.6;fontFamily=Segoe UI,Arial,sans-serif;fontSize=12;fontColor=#ECFDF5;">
+            <mxGeometry x="762" y="812" width="168" height="68" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="leg_ext" label="&lt;b style='font-size:11px;color:#F5F3FA'&gt;External / Archive&lt;/b&gt;" tooltip="Gray hexagon/folder: operator, external context, or archive">
+          <mxCell parent="Navigation" vertex="1" style="shape=folder;tabWidth=48;tabHeight=14;tabPosition=left;whiteSpace=wrap;html=1;align=center;verticalAlign=top;spacing=6;spacingTop=20;spacingBottom=6;fillColor=#1F1E26;strokeColor=#7E7A91;strokeWidth=1.6;fontFamily=Segoe UI,Arial,sans-serif;fontSize=12;fontColor=#ECEAF5;">
+            <mxGeometry x="942" y="816" width="164" height="60" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="leg_solid" label="&lt;b style='font-size:11px;color:#F5F3FA'&gt;Solid = Control / Call / I/O&lt;/b&gt;" tooltip="Solid arrow: runtime control flow, loop transition, or I/O call">
+          <mxCell parent="Navigation" vertex="1" style="rounded=1;arcSize=50;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=6;fillColor=#221C35;strokeColor=#A78BFA;strokeWidth=1.6;fontFamily=Segoe UI,Arial,sans-serif;fontSize=12;fontColor=#F5F3FF;">
+            <mxGeometry x="1118" y="820" width="224" height="52" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="leg_dash" label="&lt;b style='font-size:11px;color:#F5F3FA'&gt;Dashed = Return / Config&lt;br/&gt;Fault / Ref / Unused&lt;/b&gt;" tooltip="Dashed arrow: sequence return, constant/provenance reference, fault/exception path, or unused import">
+          <mxCell parent="Navigation" vertex="1" style="rounded=1;arcSize=50;dashed=1;dashPattern=6 4;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=6;fillColor=#362212;strokeColor=#FB923C;strokeWidth=1.6;fontFamily=Segoe UI,Arial,sans-serif;fontSize=12;fontColor=#FFF7ED;">
+            <mxGeometry x="1356" y="820" width="272" height="52" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="leg_hint" label="Navigation: Click any script card or runtime box above to open its detail tab. Every detail tab has an Overview return button at top-right. Source: shikyo13/python-projects @ 19664b0d55c1." tooltip="Overview navigation guide for Architecture.drawio.">
+          <mxCell parent="Navigation" vertex="1" style="rounded=0;align=left;whiteSpace=wrap;html=0;verticalAlign=middle;spacing=2;fillColor=none;strokeColor=none;fontFamily=Segoe UI,Arial,sans-serif;fontStyle=0;fontSize=11.5;fontColor=#ADA6BF;">
+            <mxGeometry x="52" y="892" width="1576" height="28" as="geometry" />
+          </mxCell>
+        </object>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="slot_flow" name="Slot Machine Flow">
+    <mxGraphModel pageWidth="1960" pageHeight="1180" grid="0" page="1" background="#111016" adaptiveColors="none" dx="0" dy="0" gridSize="8" guides="1" tooltips="1" connect="1" arrows="1">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="Boundaries" value="Boundaries" parent="0" />
+        <mxCell id="Connections" value="Connections" parent="0" />
+        <mxCell id="Nodes" value="Nodes" parent="0" />
+        <mxCell id="Navigation" value="Navigation" parent="0" />
+        <object id="title" label="Python Projects (19664b0d55c1)   /   Slot Machine State &amp; Loop Flow" tooltip="slot-machine/slotmachine.py:1-134: Complete state transitions, constants, validation loops, and failure paths.">
+          <mxCell parent="Navigation" vertex="1" style="rounded=0;align=left;whiteSpace=wrap;html=0;verticalAlign=middle;spacing=2;fillColor=none;strokeColor=none;fontFamily=Segoe UI,Arial,sans-serif;fontStyle=1;fontSize=22;fontColor=#F5F3FA;">
+            <mxGeometry x="36" y="18" width="1700" height="40" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="caption" label="slot-machine/slotmachine.py:1-134 - End-to-end session lifecycle, per-prompt digit/range retries, 3x3 payout scoring, and affordability retry trap" tooltip="slot-machine/slotmachine.py:1-134: Complete state transitions, constants, validation loops, and failure paths.">
+          <mxCell parent="Navigation" vertex="1" style="rounded=0;align=left;whiteSpace=wrap;html=0;verticalAlign=middle;spacing=2;fillColor=none;strokeColor=none;fontFamily=Segoe UI,Arial,sans-serif;fontStyle=0;fontSize=12.5;fontColor=#ADA6BF;">
+            <mxGeometry x="36" y="58" width="1700" height="30" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="back_overview" label="&lt;b style='font-size:12px;color:#C4B5FD'&gt;&amp;larr; Overview&lt;/b&gt;" tooltip="Return to overview page" link="data:page/id,overview">
+          <mxCell parent="Navigation" vertex="1" style="rounded=1;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=6;fillColor=#231D36;strokeColor=#A78BFA;strokeWidth=1.6;fontFamily=Segoe UI,Arial,sans-serif;fontSize=12;fontColor=#C4B5FD;absoluteArcSize=1;arcSize=16;">
+            <mxGeometry x="1756" y="22" width="168" height="36" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="b_sess" label="&lt;b style='font-size:12px;color:#9E96B8'&gt;1. Session Init &amp;amp; Outer Loop (:47-59,124-134)&lt;/b&gt;" tooltip="slot-machine/slotmachine.py:47-59,124-134: Module top-level main() call, deposit() validation, outer while loop, and quit check.">
+          <mxCell parent="Boundaries" vertex="1" style="rounded=1;dashed=1;dashPattern=8 5;whiteSpace=wrap;html=1;container=1;collapsible=0;align=left;verticalAlign=top;spacingLeft=12;spacingRight=12;spacingTop=8;fillColor=#171520;strokeColor=#322E44;strokeWidth=1.5;fontFamily=Segoe UI,Arial,sans-serif;fontSize=12;fontColor=#9E96B8;absoluteArcSize=1;arcSize=24;">
+            <mxGeometry x="56" y="104" width="536" height="1004" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="b_stake" label="&lt;b style='font-size:12px;color:#9E96B8'&gt;2. Stake Validation &amp;amp; Unaffordable Retry Zone (:3-22,61-87,104-115)&lt;/b&gt;" tooltip="slot-machine/slotmachine.py:3-22,61-87,104-115: Constants, getlines() once before spin() affordability loop, getbet() validation, and no-affordable-exit retry.">
+          <mxCell parent="Boundaries" vertex="1" style="rounded=1;dashed=1;dashPattern=8 5;whiteSpace=wrap;html=1;container=1;collapsible=0;align=left;verticalAlign=top;spacingLeft=12;spacingRight=12;spacingTop=8;fillColor=#171520;strokeColor=#322E44;strokeWidth=1.5;fontFamily=Segoe UI,Arial,sans-serif;fontSize=12;fontColor=#9E96B8;absoluteArcSize=1;arcSize=24;">
+            <mxGeometry x="636" y="104" width="684" height="1004" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="b_spin" label="&lt;b style='font-size:12px;color:#9E96B8'&gt;3. Draw, Display &amp;amp; Payout (:24-45,89-102,117-122)&lt;/b&gt;" tooltip="slot-machine/slotmachine.py:24-45,89-102,117-122: Column-major random.choices draw, row display, 3-of-a-kind scoring, and net balance return.">
+          <mxCell parent="Boundaries" vertex="1" style="rounded=1;dashed=1;dashPattern=8 5;whiteSpace=wrap;html=1;container=1;collapsible=0;align=left;verticalAlign=top;spacingLeft=12;spacingRight=12;spacingTop=8;fillColor=#171520;strokeColor=#322E44;strokeWidth=1.5;fontFamily=Segoe UI,Arial,sans-serif;fontSize=12;fontColor=#9E96B8;absoluteArcSize=1;arcSize=24;">
+            <mxGeometry x="1368" y="104" width="556" height="1004" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="s_entry" label="&lt;span style='font-size:10px;font-weight:700;color:#E3B341;letter-spacing:0.4px'&gt;ENTRY&lt;/span&gt;&lt;br/&gt;&lt;b style='font-size:13px;color:#F5F3FA'&gt;Top-Level Call: main()&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:11.5px;color:#C9D6E3'&gt;No __main__ guard; runs on import&lt;/span&gt;&lt;br/&gt;&lt;span style='font-size:10.5px;color:#FCD34D;font-family:Consolas,monospace'&gt;slot-machine/slotmachine.py:134&lt;/span&gt;" tooltip="slot-machine/slotmachine.py:134: Unconditional main() call executes whenever slotmachine.py is run or imported.">
+          <mxCell parent="Nodes" vertex="1" style="rounded=1;arcSize=50;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=6;fillColor=#221C35;strokeColor=#A78BFA;strokeWidth=1.6;fontFamily=Segoe UI,Arial,sans-serif;fontSize=12;fontColor=#F5F3FF;">
+            <mxGeometry x="154" y="144" width="340" height="88" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="s_deposit" label="&lt;span style='font-size:10px;font-weight:700;color:#E3B341;letter-spacing:0.4px'&gt;INIT STATE&lt;/span&gt;&lt;br/&gt;&lt;b style='font-size:13px;color:#F5F3FA'&gt;deposit() Positive Integer Loop&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:11.5px;color:#C9D6E3'&gt;Prompts &amp;#x27;$&amp;#x27;: isdigit() -&amp;gt; int() &amp;gt; 0&lt;br/&gt;Non-digit (-N): &amp;#x27;Please enter a number.&amp;#x27;&lt;br/&gt;&amp;lt;= 0: &amp;#x27;Amount must be greater than 0.&amp;#x27;&lt;br/&gt;&amp;#x27;²&amp;#x27;: isdigit() True -&amp;gt; int() ValueError&lt;br/&gt;(Arabic &amp;#x27;١&amp;#x27;/&amp;#x27;٢&amp;#x27; &amp;amp; full-width &amp;#x27;１&amp;#x27; parse)&lt;/span&gt;&lt;br/&gt;&lt;span style='font-size:10.5px;color:#FCD34D;font-family:Consolas,monospace'&gt;slot-machine/slotmachine.py:47-59,125&lt;/span&gt;" tooltip="slot-machine/slotmachine.py:47-59,125: Loops until a positive integer deposit initializes memory-only balance. Signed negatives take the non-digit retry; superscript '²' passes isdigit() then raises ValueError in int(); '١', '٢', '１' parse as integers.">
+          <mxCell parent="Nodes" vertex="1" style="rounded=1;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=6;fillColor=#2B2114;strokeColor=#F59E0B;strokeWidth=1.6;fontFamily=Segoe UI,Arial,sans-serif;fontSize=12;fontColor=#FFFBEB;absoluteArcSize=1;arcSize=36;">
+            <mxGeometry x="169" y="268" width="310" height="164" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="s_prompt" label="&lt;span style='font-size:10px;font-weight:700;color:#E3B341;letter-spacing:0.4px'&gt;SESSION LOOP&lt;/span&gt;&lt;br/&gt;&lt;b style='font-size:13px;color:#F5F3FA'&gt;Outer Play / Quit Prompt&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:11.5px;color:#C9D6E3'&gt;Prints &amp;#x27;Current balance is ${balance}&amp;#x27;&lt;br/&gt;Prompts &amp;#x27;Press enter to play. (q to quit).&amp;#x27;&lt;br/&gt;At $0 balance, &amp;#x27;q&amp;#x27; still quits;&lt;br/&gt;any other input calls spin(balance)&lt;/span&gt;&lt;br/&gt;&lt;span style='font-size:10.5px;color:#FCD34D;font-family:Consolas,monospace'&gt;slot-machine/slotmachine.py:126-131&lt;/span&gt;" tooltip="slot-machine/slotmachine.py:126-131: Displays current in-memory balance and waits for user input. At $0 balance, literal lowercase 'q' still exits cleanly; any other input enters spin().">
+          <mxCell parent="Nodes" vertex="1" style="rounded=1;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=6;fillColor=#172536;strokeColor=#60A5FA;strokeWidth=1.6;fontFamily=Segoe UI,Arial,sans-serif;fontSize=12;fontColor=#EFF6FF;absoluteArcSize=1;arcSize=36;">
+            <mxGeometry x="132" y="478" width="384" height="140" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="d_quit" label="&lt;b style='font-size:13px;color:#F5F3FA'&gt;answer == &amp;quot;q&amp;quot; ?&lt;/b&gt;" tooltip="slot-machine/slotmachine.py:129-130: Breaks outer loop only for literal lowercase 'q' (no .strip()); 'Q' or 'q ' starts another spin.">
+          <mxCell parent="Nodes" vertex="1" style="shape=rhombus;perimeter=rhombusPerimeter;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=6;fillColor=#331E33;strokeColor=#E879F9;strokeWidth=1.6;fontFamily=Segoe UI,Arial,sans-serif;fontSize=12;fontColor=#FDF4FF;">
+            <mxGeometry x="194" y="676" width="260" height="112" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="s_exit" label="&lt;span style='font-size:10px;font-weight:700;color:#E3B341;letter-spacing:0.4px'&gt;EXIT STATE&lt;/span&gt;&lt;br/&gt;&lt;b style='font-size:13px;color:#F5F3FA'&gt;Session Terminated&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:11.5px;color:#C9D6E3'&gt;Prints &amp;#x27;You left with ${balance}&amp;#x27;&lt;br/&gt;Balance is memory-only and discarded on exit&lt;/span&gt;&lt;br/&gt;&lt;span style='font-size:10.5px;color:#FCD34D;font-family:Consolas,monospace'&gt;slot-machine/slotmachine.py:132&lt;/span&gt;" tooltip="slot-machine/slotmachine.py:132: Prints final balance and returns from main(); no file or database persistence exists.">
+          <mxCell parent="Nodes" vertex="1" style="rounded=1;arcSize=50;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=6;fillColor=#142C21;strokeColor=#4ADE80;strokeWidth=1.6;fontFamily=Segoe UI,Arial,sans-serif;fontSize=12;fontColor=#DCFCE7;">
+            <mxGeometry x="154" y="880" width="340" height="114" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="s_consts" label="&lt;span style='font-size:10px;font-weight:700;color:#E3B341;letter-spacing:0.4px'&gt;CONFIG TABLES&lt;/span&gt;&lt;br/&gt;&lt;b style='font-size:13px;color:#F5F3FA'&gt;Module Constants &amp;amp; Payout Tables&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:11.5px;color:#C9D6E3'&gt;MAX_LINES=3 | MIN_BET=1 | MAX_BET=100 | ROWS=3 | COLS=3&lt;br/&gt;symbolcount (wt/20): A:2, B:4, C:6, D:8&lt;br/&gt;symbolvalues (mult): A:5x, B:4x, C:3x, D:2x&lt;/span&gt;&lt;br/&gt;&lt;span style='font-size:10.5px;color:#FCD34D;font-family:Consolas,monospace'&gt;slot-machine/slotmachine.py:3-22&lt;/span&gt;" tooltip="slot-machine/slotmachine.py:3-22: Hardcoded limits, 3x3 dimensions, symbol draw weights (sum=20), and row payout multipliers.">
+          <mxCell parent="Nodes" vertex="1" style="shape=document;whiteSpace=wrap;boundedLbl=1;size=0.14;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=10;spacingTop=4;spacingBottom=4;fillColor=#162922;strokeColor=#34D399;strokeWidth=1.6;fontFamily=Segoe UI,Arial,sans-serif;fontSize=12;fontColor=#ECFDF5;">
+            <mxGeometry x="746" y="144" width="464" height="118" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="s_lines" label="&lt;span style='font-size:10px;font-weight:700;color:#E3B341;letter-spacing:0.4px'&gt;OUTSIDE BET LOOP&lt;/span&gt;&lt;br/&gt;&lt;b style='font-size:13px;color:#F5F3FA'&gt;getlines() Once Per Spin&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:11.5px;color:#C9D6E3'&gt;Called ONCE at :105 before spin() bet loop&lt;br/&gt;Prompt &amp;#x27;1-3)? &amp;#x27; / error &amp;#x27;1-3)&amp;#x27;; digits 1..3&lt;br/&gt;&amp;#x27;²&amp;#x27; passes isdigit -&amp;gt; int() ValueError (:64-65)&lt;br/&gt;(Arabic &amp;#x27;١&amp;#x27;/&amp;#x27;٢&amp;#x27; &amp;amp; full-width &amp;#x27;１&amp;#x27; convert)&lt;/span&gt;&lt;br/&gt;&lt;span style='font-size:10.5px;color:#FCD34D;font-family:Consolas,monospace'&gt;slot-machine/slotmachine.py:61-73,105&lt;/span&gt;" tooltip="slot-machine/slotmachine.py:61-73,105: Selects 1..3 active paylines once per spin; cannot be lowered if spin() later finds totalbet &gt; balance. Signed negatives take the non-digit retry; '²' raises ValueError in int(); '١', '٢', '１' convert.">
+          <mxCell parent="Nodes" vertex="1" style="rounded=1;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=6;fillColor=#2B2114;strokeColor=#F59E0B;strokeWidth=1.6;fontFamily=Segoe UI,Arial,sans-serif;fontSize=12;fontColor=#FFFBEB;absoluteArcSize=1;arcSize=36;">
+            <mxGeometry x="818" y="296" width="320" height="148" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="s_bet" label="&lt;span style='font-size:10px;font-weight:700;color:#E3B341;letter-spacing:0.4px'&gt;CALLED BY spin()&lt;/span&gt;&lt;br/&gt;&lt;b style='font-size:13px;color:#F5F3FA'&gt;getbet() Per-Line Bet Prompt&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:11.5px;color:#C9D6E3'&gt;Prompts &amp;#x27;$&amp;#x27;: isdigit() -&amp;gt; int() in 1..100&lt;br/&gt;Returns bet (:87) to spin() while loop&lt;br/&gt;&amp;#x27;²&amp;#x27; passes isdigit -&amp;gt; int() ValueError (:78-79)&lt;br/&gt;(Arabic &amp;#x27;١&amp;#x27;/&amp;#x27;٢&amp;#x27; &amp;amp; full-width &amp;#x27;１&amp;#x27; convert)&lt;/span&gt;&lt;br/&gt;&lt;span style='font-size:10.5px;color:#FCD34D;font-family:Consolas,monospace'&gt;slot-machine/slotmachine.py:75-87,107&lt;/span&gt;" tooltip="slot-machine/slotmachine.py:75-87,107: Reads per-line wager in 1..100 and returns bet at :87 to spin()'s affordability loop. Signed negatives take non-digit retry; '²' raises ValueError in int(); '١', '٢', '１' convert.">
+          <mxCell parent="Nodes" vertex="1" style="rounded=1;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=6;fillColor=#2B2114;strokeColor=#F59E0B;strokeWidth=1.6;fontFamily=Segoe UI,Arial,sans-serif;fontSize=12;fontColor=#FFFBEB;absoluteArcSize=1;arcSize=36;">
+            <mxGeometry x="818" y="476" width="320" height="148" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="d_afford" label="&lt;b style='font-size:13px;color:#F5F3FA'&gt;totalbet &amp;gt; balance ?&lt;/b&gt;" tooltip="slot-machine/slotmachine.py:108-113: Inside spin(), computes totalbet = bet * lines (:108), checks totalbet &gt; balance (:110), prints balance message (:111) and retries getbet(), or breaks (:112-113).">
+          <mxCell parent="Nodes" vertex="1" style="shape=rhombus;perimeter=rhombusPerimeter;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=6;fillColor=#331E33;strokeColor=#E879F9;strokeWidth=1.6;fontFamily=Segoe UI,Arial,sans-serif;fontSize=12;fontColor=#FDF4FF;">
+            <mxGeometry x="838" y="664" width="280" height="112" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="s_stake_ok" label="&lt;span style='font-size:10px;font-weight:700;color:#E3B341;letter-spacing:0.4px'&gt;PROCEED&lt;/span&gt;&lt;br/&gt;&lt;b style='font-size:13px;color:#F5F3FA'&gt;Stake Confirmed (spin)&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:11.5px;color:#C9D6E3'&gt;Break loop; prints exact summary:&lt;br/&gt;&amp;quot;You are betting ${bet} on {lines}.&lt;br/&gt;Total bet is equal to: ${totalbet}&amp;quot;&lt;/span&gt;&lt;br/&gt;&lt;span style='font-size:10.5px;color:#FCD34D;font-family:Consolas,monospace'&gt;slot-machine/slotmachine.py:112-115&lt;/span&gt;" tooltip="slot-machine/slotmachine.py:112-115: Exits spin() affordability loop once totalbet &lt;= balance and prints exact bet summary at line 115.">
+          <mxCell parent="Nodes" vertex="1" style="rounded=1;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=6;fillColor=#142C21;strokeColor=#4ADE80;strokeWidth=1.6;fontFamily=Segoe UI,Arial,sans-serif;fontSize=12;fontColor=#DCFCE7;absoluteArcSize=1;arcSize=36;">
+            <mxGeometry x="790" y="810" width="376" height="118" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="s_deadlock" label="&lt;span style='font-size:10px;font-weight:700;color:#E3B341;letter-spacing:0.4px'&gt;KNOWN BUG&lt;/span&gt;&lt;br/&gt;&lt;b style='font-size:13px;color:#F5F3FA'&gt;No-Affordable-Exit Retry (balance &amp;lt; lines)&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:11.5px;color:#C9D6E3'&gt;Once spin() starts with balance &amp;lt; lines (incl. $0),&lt;br/&gt;min valid bet ($1 * lines) always exceeds balance.&lt;br/&gt;Loop still accepts input; no path to getlines() or quit.&lt;br/&gt;Exits only via Ctrl+C, EOF, or int() error (e.g. &amp;#x27;²&amp;#x27;).&lt;/span&gt;&lt;br/&gt;&lt;span style='font-size:10.5px;color:#FCD34D;font-family:Consolas,monospace'&gt;slot-machine/slotmachine.py:78-79,105-113,126-131&lt;/span&gt;" tooltip="slot-machine/slotmachine.py:78-79,105-113,126-131: Because getlines() runs once at :105 before the bet loop, balance &lt; lines leaves no affordable exit. The loop continues prompting; Ctrl+C, EOF, or uncaught int() conversion at :79 terminates the program.">
+          <mxCell parent="Nodes" vertex="1" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=10;spacingTop=4;spacingBottom=4;fillColor=#3B1820;strokeColor=#FB7185;strokeWidth=1.6;fontFamily=Segoe UI,Arial,sans-serif;fontSize=12;fontColor=#FFF1F2;absoluteArcSize=1;arcSize=16;">
+            <mxGeometry x="742" y="950" width="472" height="144" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="s_draw" label="&lt;span style='font-size:10px;font-weight:700;color:#E3B341;letter-spacing:0.4px'&gt;RNG DRAW&lt;/span&gt;&lt;br/&gt;&lt;b style='font-size:13px;color:#F5F3FA'&gt;getslotspin(ROWS, COLS, symbolcount)&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:11.5px;color:#C9D6E3'&gt;Builds parallel allsymbols &amp;amp; weights lists&lt;br/&gt;3 columns x 3 rows via random.choices (with replacement)&lt;br/&gt;Returns column-major list[list[str]]&lt;/span&gt;&lt;br/&gt;&lt;span style='font-size:10.5px;color:#FCD34D;font-family:Consolas,monospace'&gt;slot-machine/slotmachine.py:24-36,117&lt;/span&gt;" tooltip="slot-machine/slotmachine.py:24-36,117: Generates 3 independent weighted columns of 3 symbols each using random.choices.">
+          <mxCell parent="Nodes" vertex="1" style="rounded=1;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=6;fillColor=#172536;strokeColor=#60A5FA;strokeWidth=1.6;fontFamily=Segoe UI,Arial,sans-serif;fontSize=12;fontColor=#EFF6FF;absoluteArcSize=1;arcSize=36;">
+            <mxGeometry x="1446" y="154" width="400" height="126" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="s_print" label="&lt;span style='font-size:10px;font-weight:700;color:#E3B341;letter-spacing:0.4px'&gt;RENDER&lt;/span&gt;&lt;br/&gt;&lt;b style='font-size:13px;color:#F5F3FA'&gt;printslots(slots)&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:11.5px;color:#C9D6E3'&gt;Transposes 3 columns into 3 horizontal rows&lt;br/&gt;Prints &amp;#x27; | &amp;#x27; between cols (:41-42), &amp;#x27;&amp;#x27; last (:43-44)&lt;br/&gt;Final print() separates each row (:45)&lt;/span&gt;&lt;br/&gt;&lt;span style='font-size:10.5px;color:#FCD34D;font-family:Consolas,monospace'&gt;slot-machine/slotmachine.py:38-45,118&lt;/span&gt;" tooltip="slot-machine/slotmachine.py:38-45,118: Iterates row index 0..2 across all columns, printing ' | ' between columns and a newline via print() at :45 after each row.">
+          <mxCell parent="Nodes" vertex="1" style="rounded=1;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=6;fillColor=#2B2114;strokeColor=#F59E0B;strokeWidth=1.6;fontFamily=Segoe UI,Arial,sans-serif;fontSize=12;fontColor=#FFFBEB;absoluteArcSize=1;arcSize=36;">
+            <mxGeometry x="1446" y="320" width="400" height="124" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="d_match" label="&lt;b style='font-size:13px;color:#F5F3FA'&gt;All 3 cols match row?&lt;/b&gt;" tooltip="slot-machine/slotmachine.py:89-97: Outer loop for line in range(lines) (:92) compares columns[0][line] against every column[line].">
+          <mxCell parent="Nodes" vertex="1" style="shape=rhombus;perimeter=rhombusPerimeter;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=6;fillColor=#331E33;strokeColor=#E879F9;strokeWidth=1.6;fontFamily=Segoe UI,Arial,sans-serif;fontSize=12;fontColor=#FDF4FF;">
+            <mxGeometry x="1496" y="492" width="300" height="116" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="s_win" label="&lt;span style='font-size:10px;font-weight:700;color:#E3B341;letter-spacing:0.4px'&gt;MATCH&lt;/span&gt;&lt;br/&gt;&lt;b style='font-size:13px;color:#F5F3FA'&gt;Row Win (for-else)&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:11.5px;color:#C9D6E3'&gt;winnings += values[sym] * bet&lt;br/&gt;winninglines.append(line + 1)&lt;br/&gt;Continues for remaining lines&lt;/span&gt;&lt;br/&gt;&lt;span style='font-size:10.5px;color:#FCD34D;font-family:Consolas,monospace'&gt;slotmachine.py:92,98-100&lt;/span&gt;" tooltip="slot-machine/slotmachine.py:92,98-100: Python for-else executes when no column mismatched; awards multiplier * bet, records 1-based line number, and continues checking remaining selected rows.">
+          <mxCell parent="Nodes" vertex="1" style="rounded=1;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=6;fillColor=#142C21;strokeColor=#4ADE80;strokeWidth=1.6;fontFamily=Segoe UI,Arial,sans-serif;fontSize=12;fontColor=#DCFCE7;absoluteArcSize=1;arcSize=36;">
+            <mxGeometry x="1430" y="676" width="206" height="126" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="s_miss" label="&lt;span style='font-size:10px;font-weight:700;color:#E3B341;letter-spacing:0.4px'&gt;NO MATCH&lt;/span&gt;&lt;br/&gt;&lt;b style='font-size:13px;color:#F5F3FA'&gt;Row Mismatch&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:11.5px;color:#C9D6E3'&gt;break inner column loop only&lt;br/&gt;No payout for this row&lt;br/&gt;Continues for remaining lines&lt;/span&gt;&lt;br/&gt;&lt;span style='font-size:10.5px;color:#FCD34D;font-family:Consolas,monospace'&gt;slotmachine.py:92,96-97&lt;/span&gt;" tooltip="slot-machine/slotmachine.py:92,96-97: First differing symbol breaks out of inner column loop only; outer loop continues checking remaining selected rows.">
+          <mxCell parent="Nodes" vertex="1" style="rounded=1;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=6;fillColor=#1F1E26;strokeColor=#7E7A91;strokeWidth=1.6;fontFamily=Segoe UI,Arial,sans-serif;fontSize=12;fontColor=#ECEAF5;absoluteArcSize=1;arcSize=36;">
+            <mxGeometry x="1656" y="676" width="206" height="126" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="s_delta" label="&lt;span style='font-size:10px;font-weight:700;color:#E3B341;letter-spacing:0.4px'&gt;SETTLE&lt;/span&gt;&lt;br/&gt;&lt;b style='font-size:13px;color:#F5F3FA'&gt;Print Payout &amp;amp; Return Net Delta&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:11.5px;color:#C9D6E3'&gt;Prints &amp;#x27;You won ${winnings}.&amp;#x27; and 1-based winninglines&lt;br/&gt;Returns winnings - totalbet to main()&lt;br/&gt;main() updates balance += delta&lt;/span&gt;&lt;br/&gt;&lt;span style='font-size:10.5px;color:#FCD34D;font-family:Consolas,monospace'&gt;slot-machine/slotmachine.py:119-122,131&lt;/span&gt;" tooltip="slot-machine/slotmachine.py:119-122,131: Prints total winnings and winning line numbers, returns net profit/loss to update balance.">
+          <mxCell parent="Nodes" vertex="1" style="rounded=1;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=6;fillColor=#221C35;strokeColor=#A78BFA;strokeWidth=1.6;fontFamily=Segoe UI,Arial,sans-serif;fontSize=12;fontColor=#F5F3FF;absoluteArcSize=1;arcSize=36;">
+            <mxGeometry x="1446" y="876" width="400" height="134" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="e_en_dep" label="balance = deposit()" tooltip="slot-machine/slotmachine.py:125: Calls deposit() once at start of main().">
+          <mxCell parent="Connections" edge="1" source="s_entry" target="s_deposit" style="edgeStyle=orthogonalEdgeStyle;rounded=1;jettySize=auto;orthogonalLoop=1;exitX=0.5;exitY=1.0;exitDx=0;exitDy=0;entryX=0.5;entryY=0.0;entryDx=0;entryDy=0;startArrow=none;endArrow=block;endFill=1;endSize=8;strokeWidth=1.8;strokeColor=#A78BFA;html=1;fontFamily=Segoe UI,Arial,sans-serif;fontSize=11;fontStyle=1;fontColor=#A78BFA;labelBackgroundColor=#111016;">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="e_dep_nondig" label="not isdigit()&lt;br/&gt;(incl. -N)" tooltip="slot-machine/slotmachine.py:50,56-57: Non-digit input (including signed negatives like -5) prints 'Please enter a number.' and retries deposit().">
+          <mxCell parent="Connections" edge="1" source="s_deposit" target="s_deposit" style="edgeStyle=orthogonalEdgeStyle;rounded=1;jettySize=auto;orthogonalLoop=1;exitX=0.0;exitY=0.28;exitDx=0;exitDy=0;entryX=0.0;entryY=0.72;entryDx=0;entryDy=0;startArrow=none;endArrow=block;endFill=1;endSize=8;strokeWidth=1.8;strokeColor=#FBBF24;html=1;fontFamily=Segoe UI,Arial,sans-serif;fontSize=11;fontStyle=1;fontColor=#FBBF24;labelBackgroundColor=#111016;">
+            <mxGeometry relative="1" as="geometry" x="0.0">
+              <Array as="points">
+                <mxPoint x="112" y="314" />
+                <mxPoint x="112" y="386" />
+              </Array>
+              <mxPoint x="0" y="0" as="offset" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object id="e_dep_range" label="&amp;lt;= 0&lt;br/&gt;retry" tooltip="slot-machine/slotmachine.py:52,54-55: Digit string &lt;= 0 (e.g. '0') prints 'Amount must be greater than 0.' and retries deposit().">
+          <mxCell parent="Connections" edge="1" source="s_deposit" target="s_deposit" style="edgeStyle=orthogonalEdgeStyle;rounded=1;jettySize=auto;orthogonalLoop=1;exitX=1.0;exitY=0.28;exitDx=0;exitDy=0;entryX=1.0;entryY=0.72;entryDx=0;entryDy=0;startArrow=none;endArrow=block;endFill=1;endSize=8;strokeWidth=1.8;strokeColor=#FBBF24;html=1;fontFamily=Segoe UI,Arial,sans-serif;fontSize=11;fontStyle=1;fontColor=#FBBF24;labelBackgroundColor=#111016;">
+            <mxGeometry relative="1" as="geometry" x="0.0">
+              <Array as="points">
+                <mxPoint x="534" y="314" />
+                <mxPoint x="534" y="386" />
+              </Array>
+              <mxPoint x="0" y="0" as="offset" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object id="e_dep_pr" label="amount &amp;gt; 0" tooltip="slot-machine/slotmachine.py:52-59: Returns positive integer balance to enter outer while loop.">
+          <mxCell parent="Connections" edge="1" source="s_deposit" target="s_prompt" style="edgeStyle=orthogonalEdgeStyle;rounded=1;jettySize=auto;orthogonalLoop=1;exitX=0.5;exitY=1.0;exitDx=0;exitDy=0;entryX=0.5;entryY=0.0;entryDx=0;entryDy=0;startArrow=none;endArrow=block;endFill=1;endSize=8;strokeWidth=1.8;strokeColor=#4ADE80;html=1;fontFamily=Segoe UI,Arial,sans-serif;fontSize=11;fontStyle=1;fontColor=#4ADE80;labelBackgroundColor=#111016;">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="e_pr_dq" label="answer" tooltip="slot-machine/slotmachine.py:128-129: Evaluates raw input string against 'q'.">
+          <mxCell parent="Connections" edge="1" source="s_prompt" target="d_quit" style="edgeStyle=orthogonalEdgeStyle;rounded=1;jettySize=auto;orthogonalLoop=1;exitX=0.5;exitY=1.0;exitDx=0;exitDy=0;entryX=0.5;entryY=0.0;entryDx=0;entryDy=0;startArrow=none;endArrow=block;endFill=1;endSize=8;strokeWidth=1.8;strokeColor=#A78BFA;html=1;fontFamily=Segoe UI,Arial,sans-serif;fontSize=11;fontStyle=1;fontColor=#A78BFA;labelBackgroundColor=#111016;">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="e_dq_ex" label="Yes (&quot;q&quot;)" tooltip="slot-machine/slotmachine.py:129-130: Literal lowercase 'q' breaks out of main() loop (even when balance == 0).">
+          <mxCell parent="Connections" edge="1" source="d_quit" target="s_exit" style="edgeStyle=orthogonalEdgeStyle;rounded=1;jettySize=auto;orthogonalLoop=1;exitX=0.5;exitY=1.0;exitDx=0;exitDy=0;entryX=0.5;entryY=0.0;entryDx=0;entryDy=0;startArrow=none;endArrow=block;endFill=1;endSize=8;strokeWidth=1.8;strokeColor=#4ADE80;html=1;fontFamily=Segoe UI,Arial,sans-serif;fontSize=11;fontStyle=1;fontColor=#4ADE80;labelBackgroundColor=#111016;">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="e_dq_lines" label="No (play spin)" tooltip="slot-machine/slotmachine.py:131: Any string other than 'q' calls spin(balance), starting with getlines() at :105.">
+          <mxCell parent="Connections" edge="1" source="d_quit" target="s_lines" style="edgeStyle=orthogonalEdgeStyle;rounded=1;jettySize=auto;orthogonalLoop=1;exitX=1.0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.0;entryY=0.18;entryDx=0;entryDy=0;startArrow=none;endArrow=block;endFill=1;endSize=8;strokeWidth=1.8;strokeColor=#60A5FA;html=1;fontFamily=Segoe UI,Arial,sans-serif;fontSize=11;fontStyle=1;fontColor=#60A5FA;labelBackgroundColor=#111016;">
+            <mxGeometry relative="1" as="geometry" x="0.8">
+              <Array as="points">
+                <mxPoint x="614" y="732" />
+                <mxPoint x="614" y="323" />
+              </Array>
+              <mxPoint x="0" y="-14" as="offset" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object id="e_co_li" label="MAX_LINES=3" tooltip="slot-machine/slotmachine.py:3,63,66: MAX_LINES sets upper bound of getlines().">
+          <mxCell parent="Connections" edge="1" source="s_consts" target="s_lines" style="edgeStyle=orthogonalEdgeStyle;rounded=1;jettySize=auto;orthogonalLoop=1;exitX=0.5;exitY=1.0;exitDx=0;exitDy=0;entryX=0.5;entryY=0.0;entryDx=0;entryDy=0;startArrow=none;endArrow=block;endFill=1;endSize=8;dashed=1;dashPattern=6 4;strokeWidth=1.8;strokeColor=#34D399;html=1;fontFamily=Segoe UI,Arial,sans-serif;fontSize=11;fontStyle=1;fontColor=#34D399;labelBackgroundColor=#111016;">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="e_co_dr" label="3x3 + weights" tooltip="slot-machine/slotmachine.py:7-22,117: ROWS, COLS, symbolcount, and symbolvalues configure spin and payout.">
+          <mxCell parent="Connections" edge="1" source="s_consts" target="s_draw" style="edgeStyle=orthogonalEdgeStyle;rounded=1;jettySize=auto;orthogonalLoop=1;exitX=1.0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.0;entryY=0.39;entryDx=0;entryDy=0;startArrow=none;endArrow=block;endFill=1;endSize=8;dashed=1;dashPattern=6 4;strokeWidth=1.8;strokeColor=#34D399;html=1;fontFamily=Segoe UI,Arial,sans-serif;fontSize=11;fontStyle=1;fontColor=#34D399;labelBackgroundColor=#111016;">
+            <mxGeometry relative="1" as="geometry">
+              <mxPoint x="0" y="-14" as="offset" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object id="e_li_nondig" label="not isdigit()&lt;br/&gt;(incl. -N)" tooltip="slot-machine/slotmachine.py:64,70-71: Non-digit input (including signed negatives) prints 'Please enter a number.' and retries getlines().">
+          <mxCell parent="Connections" edge="1" source="s_lines" target="s_lines" style="edgeStyle=orthogonalEdgeStyle;rounded=1;jettySize=auto;orthogonalLoop=1;exitX=0.0;exitY=0.48;exitDx=0;exitDy=0;entryX=0.0;entryY=0.86;entryDx=0;entryDy=0;startArrow=none;endArrow=block;endFill=1;endSize=8;strokeWidth=1.8;strokeColor=#FBBF24;html=1;fontFamily=Segoe UI,Arial,sans-serif;fontSize=11;fontStyle=1;fontColor=#FBBF24;labelBackgroundColor=#111016;">
+            <mxGeometry relative="1" as="geometry" x="0.0">
+              <Array as="points">
+                <mxPoint x="726" y="367" />
+                <mxPoint x="726" y="423" />
+              </Array>
+              <mxPoint x="0" y="0" as="offset" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object id="e_li_range" label="not 1..3&lt;br/&gt;retry" tooltip="slot-machine/slotmachine.py:66,68-69: Digit outside 1..MAX_LINES prints 'Number of lines must be between 1-3)' and retries getlines().">
+          <mxCell parent="Connections" edge="1" source="s_lines" target="s_lines" style="edgeStyle=orthogonalEdgeStyle;rounded=1;jettySize=auto;orthogonalLoop=1;exitX=1.0;exitY=0.28;exitDx=0;exitDy=0;entryX=1.0;entryY=0.76;entryDx=0;entryDy=0;startArrow=none;endArrow=block;endFill=1;endSize=8;strokeWidth=1.8;strokeColor=#FBBF24;html=1;fontFamily=Segoe UI,Arial,sans-serif;fontSize=11;fontStyle=1;fontColor=#FBBF24;labelBackgroundColor=#111016;">
+            <mxGeometry relative="1" as="geometry" x="0.0">
+              <Array as="points">
+                <mxPoint x="1218" y="337" />
+                <mxPoint x="1218" y="408" />
+              </Array>
+              <mxPoint x="0" y="0" as="offset" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object id="e_li_bet" label="lines in 1..3 (:73,105)" tooltip="slot-machine/slotmachine.py:73,105-107: Returns selected line count and enters spin()'s inner while True affordability loop.">
+          <mxCell parent="Connections" edge="1" source="s_lines" target="s_bet" style="edgeStyle=orthogonalEdgeStyle;rounded=1;jettySize=auto;orthogonalLoop=1;exitX=0.5;exitY=1.0;exitDx=0;exitDy=0;entryX=0.5;entryY=0.0;entryDx=0;entryDy=0;startArrow=none;endArrow=block;endFill=1;endSize=8;strokeWidth=1.8;strokeColor=#F59E0B;html=1;fontFamily=Segoe UI,Arial,sans-serif;fontSize=11;fontStyle=1;fontColor=#F59E0B;labelBackgroundColor=#111016;">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="e_bet_nondig" label="not isdigit()&lt;br/&gt;(incl. -N)" tooltip="slot-machine/slotmachine.py:78,84-85: Non-digit input (including signed negatives) prints 'Please enter a number.' and retries getbet().">
+          <mxCell parent="Connections" edge="1" source="s_bet" target="s_bet" style="edgeStyle=orthogonalEdgeStyle;rounded=1;jettySize=auto;orthogonalLoop=1;exitX=0.0;exitY=0.26;exitDx=0;exitDy=0;entryX=0.0;entryY=0.74;entryDx=0;entryDy=0;startArrow=none;endArrow=block;endFill=1;endSize=8;strokeWidth=1.8;strokeColor=#FBBF24;html=1;fontFamily=Segoe UI,Arial,sans-serif;fontSize=11;fontStyle=1;fontColor=#FBBF24;labelBackgroundColor=#111016;">
+            <mxGeometry relative="1" as="geometry" x="0.0">
+              <Array as="points">
+                <mxPoint x="726" y="514" />
+                <mxPoint x="726" y="586" />
+              </Array>
+              <mxPoint x="0" y="0" as="offset" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object id="e_bet_range" label="not 1..100&lt;br/&gt;retry" tooltip="slot-machine/slotmachine.py:80,82-83: Digit outside MIN_BET..MAX_BET prints 'Bet must be between $1 - $100.' and retries getbet().">
+          <mxCell parent="Connections" edge="1" source="s_bet" target="s_bet" style="edgeStyle=orthogonalEdgeStyle;rounded=1;jettySize=auto;orthogonalLoop=1;exitX=1.0;exitY=0.18;exitDx=0;exitDy=0;entryX=1.0;entryY=0.54;entryDx=0;entryDy=0;startArrow=none;endArrow=block;endFill=1;endSize=8;strokeWidth=1.8;strokeColor=#FBBF24;html=1;fontFamily=Segoe UI,Arial,sans-serif;fontSize=11;fontStyle=1;fontColor=#FBBF24;labelBackgroundColor=#111016;">
+            <mxGeometry relative="1" as="geometry" x="0.0">
+              <Array as="points">
+                <mxPoint x="1196" y="503" />
+                <mxPoint x="1196" y="556" />
+              </Array>
+              <mxPoint x="0" y="0" as="offset" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object id="e_bet_da" label="spin(): totalbet = bet * lines" tooltip="slot-machine/slotmachine.py:87,108-110: getbet() returns bet (:87); spin() computes totalbet = bet * lines (:108) and compares to balance (:110).">
+          <mxCell parent="Connections" edge="1" source="s_bet" target="d_afford" style="edgeStyle=orthogonalEdgeStyle;rounded=1;jettySize=auto;orthogonalLoop=1;exitX=0.5;exitY=1.0;exitDx=0;exitDy=0;entryX=0.5;entryY=0.0;entryDx=0;entryDy=0;startArrow=none;endArrow=block;endFill=1;endSize=8;strokeWidth=1.8;strokeColor=#F59E0B;html=1;fontFamily=Segoe UI,Arial,sans-serif;fontSize=11;fontStyle=1;fontColor=#F59E0B;labelBackgroundColor=#111016;">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="e_da_retry" label="Yes (&amp;gt; bal)&lt;br/&gt;spin() retry" tooltip="slot-machine/slotmachine.py:110-111: Prints insufficient balance and loops inside spin() back to getbet() without changing lines.">
+          <mxCell parent="Connections" edge="1" source="d_afford" target="s_bet" style="edgeStyle=orthogonalEdgeStyle;rounded=1;jettySize=auto;orthogonalLoop=1;exitX=1.0;exitY=0.5;exitDx=0;exitDy=0;entryX=1.0;entryY=0.84;entryDx=0;entryDy=0;startArrow=none;endArrow=block;endFill=1;endSize=8;strokeWidth=1.8;strokeColor=#FBBF24;html=1;fontFamily=Segoe UI,Arial,sans-serif;fontSize=11;fontStyle=1;fontColor=#FBBF24;labelBackgroundColor=#111016;">
+            <mxGeometry relative="1" as="geometry" x="0.0">
+              <Array as="points">
+                <mxPoint x="1272" y="720" />
+                <mxPoint x="1272" y="600" />
+              </Array>
+              <mxPoint x="0" y="0" as="offset" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object id="e_da_ok" label="No (&amp;lt;= balance)" tooltip="slot-machine/slotmachine.py:112-113: Breaks out of spin() affordability loop when balance covers totalbet.">
+          <mxCell parent="Connections" edge="1" source="d_afford" target="s_stake_ok" style="edgeStyle=orthogonalEdgeStyle;rounded=1;jettySize=auto;orthogonalLoop=1;exitX=0.5;exitY=1.0;exitDx=0;exitDy=0;entryX=0.5;entryY=0.0;entryDx=0;entryDy=0;startArrow=none;endArrow=block;endFill=1;endSize=8;strokeWidth=1.8;strokeColor=#4ADE80;html=1;fontFamily=Segoe UI,Arial,sans-serif;fontSize=11;fontStyle=1;fontColor=#4ADE80;labelBackgroundColor=#111016;">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="e_da_dead" label="balance&lt;br/&gt;&amp;lt; lines" tooltip="slot-machine/slotmachine.py:105-113: When balance &lt; lines (including $0), no valid bet &gt;= $1 can pass; retry loop has no affordable exit.">
+          <mxCell parent="Connections" edge="1" source="d_afford" target="s_deadlock" style="edgeStyle=orthogonalEdgeStyle;rounded=1;jettySize=auto;orthogonalLoop=1;exitX=0.0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.0;entryY=0.5;entryDx=0;entryDy=0;startArrow=none;endArrow=block;endFill=1;endSize=8;dashed=1;dashPattern=6 4;strokeWidth=1.8;strokeColor=#FB7185;html=1;fontFamily=Segoe UI,Arial,sans-serif;fontSize=11;fontStyle=1;fontColor=#FB7185;labelBackgroundColor=#111016;">
+            <mxGeometry relative="1" as="geometry" x="0.0">
+              <Array as="points">
+                <mxPoint x="684" y="720" />
+                <mxPoint x="684" y="1022" />
+              </Array>
+              <mxPoint x="0" y="0" as="offset" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object id="e_ok_draw" label="spin reels" tooltip="slot-machine/slotmachine.py:117: Calls getslotspin(ROWS, COLS, symbolcount) after stake confirmation.">
+          <mxCell parent="Connections" edge="1" source="s_stake_ok" target="s_draw" style="edgeStyle=orthogonalEdgeStyle;rounded=1;jettySize=auto;orthogonalLoop=1;exitX=1.0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.0;entryY=0.72;entryDx=0;entryDy=0;startArrow=none;endArrow=block;endFill=1;endSize=8;strokeWidth=1.8;strokeColor=#A78BFA;html=1;fontFamily=Segoe UI,Arial,sans-serif;fontSize=11;fontStyle=1;fontColor=#A78BFA;labelBackgroundColor=#111016;">
+            <mxGeometry relative="1" as="geometry" x="0.5">
+              <Array as="points">
+                <mxPoint x="1344" y="869" />
+                <mxPoint x="1344" y="245" />
+              </Array>
+              <mxPoint x="0" y="-14" as="offset" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object id="e_dr_pr" label="3x3 columns" tooltip="slot-machine/slotmachine.py:117-118: Passes column-major grid to printslots(slots).">
+          <mxCell parent="Connections" edge="1" source="s_draw" target="s_print" style="edgeStyle=orthogonalEdgeStyle;rounded=1;jettySize=auto;orthogonalLoop=1;exitX=0.5;exitY=1.0;exitDx=0;exitDy=0;entryX=0.5;entryY=0.0;entryDx=0;entryDy=0;startArrow=none;endArrow=block;endFill=1;endSize=8;strokeWidth=1.8;strokeColor=#A78BFA;html=1;fontFamily=Segoe UI,Arial,sans-serif;fontSize=11;fontStyle=1;fontColor=#A78BFA;labelBackgroundColor=#111016;">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="e_pr_dm" label="checkwinnings()" tooltip="slot-machine/slotmachine.py:119: Scores top 'lines' rows using checkwinnings(slots, lines, bet, symbolvalues).">
+          <mxCell parent="Connections" edge="1" source="s_print" target="d_match" style="edgeStyle=orthogonalEdgeStyle;rounded=1;jettySize=auto;orthogonalLoop=1;exitX=0.5;exitY=1.0;exitDx=0;exitDy=0;entryX=0.5;entryY=0.0;entryDx=0;entryDy=0;startArrow=none;endArrow=block;endFill=1;endSize=8;strokeWidth=1.8;strokeColor=#A78BFA;html=1;fontFamily=Segoe UI,Arial,sans-serif;fontSize=11;fontStyle=1;fontColor=#A78BFA;labelBackgroundColor=#111016;">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="e_dm_win" label="All 3 equal" tooltip="slot-machine/slotmachine.py:98-100: All columns match columns[0][line]; enters for-else payout branch.">
+          <mxCell parent="Connections" edge="1" source="d_match" target="s_win" style="edgeStyle=orthogonalEdgeStyle;rounded=1;jettySize=auto;orthogonalLoop=1;exitX=0.25;exitY=0.75;exitDx=0;exitDy=0;entryX=0.5;entryY=0.0;entryDx=0;entryDy=0;startArrow=none;endArrow=block;endFill=1;endSize=8;strokeWidth=1.8;strokeColor=#4ADE80;html=1;fontFamily=Segoe UI,Arial,sans-serif;fontSize=11;fontStyle=1;fontColor=#4ADE80;labelBackgroundColor=#111016;">
+            <mxGeometry relative="1" as="geometry" x="-0.25">
+              <Array as="points">
+                <mxPoint x="1571" y="638" />
+                <mxPoint x="1533" y="638" />
+              </Array>
+              <mxPoint x="-46" y="0" as="offset" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object id="e_dm_miss" label="Mismatch" tooltip="slot-machine/slotmachine.py:96-97: Breaks inner column loop on first differing symbol.">
+          <mxCell parent="Connections" edge="1" source="d_match" target="s_miss" style="edgeStyle=orthogonalEdgeStyle;rounded=1;jettySize=auto;orthogonalLoop=1;exitX=0.75;exitY=0.75;exitDx=0;exitDy=0;entryX=0.5;entryY=0.0;entryDx=0;entryDy=0;startArrow=none;endArrow=block;endFill=1;endSize=8;strokeWidth=1.8;strokeColor=#FB7185;html=1;fontFamily=Segoe UI,Arial,sans-serif;fontSize=11;fontStyle=1;fontColor=#FB7185;labelBackgroundColor=#111016;">
+            <mxGeometry relative="1" as="geometry" x="-0.25">
+              <Array as="points">
+                <mxPoint x="1721" y="638" />
+                <mxPoint x="1759" y="638" />
+              </Array>
+              <mxPoint x="44" y="0" as="offset" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object id="e_win_loop" label="next&lt;br/&gt;line" tooltip="slot-machine/slotmachine.py:92,98-100: Outer for line in range(lines) continues checking remaining selected rows after a win.">
+          <mxCell parent="Connections" edge="1" source="s_win" target="d_match" style="edgeStyle=orthogonalEdgeStyle;rounded=1;jettySize=auto;orthogonalLoop=1;exitX=0.0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.0;entryY=0.5;entryDx=0;entryDy=0;startArrow=none;endArrow=block;endFill=1;endSize=8;strokeWidth=1.8;strokeColor=#4ADE80;html=1;fontFamily=Segoe UI,Arial,sans-serif;fontSize=11;fontStyle=1;fontColor=#4ADE80;labelBackgroundColor=#111016;">
+            <mxGeometry relative="1" as="geometry" x="0.0">
+              <Array as="points">
+                <mxPoint x="1398" y="739" />
+                <mxPoint x="1398" y="550" />
+              </Array>
+              <mxPoint x="0" y="0" as="offset" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object id="e_miss_loop" label="next&lt;br/&gt;line" tooltip="slot-machine/slotmachine.py:92,96-97: Inner break exits column loop only; outer loop checks remaining selected rows.">
+          <mxCell parent="Connections" edge="1" source="s_miss" target="d_match" style="edgeStyle=orthogonalEdgeStyle;rounded=1;jettySize=auto;orthogonalLoop=1;exitX=1.0;exitY=0.5;exitDx=0;exitDy=0;entryX=1.0;entryY=0.5;entryDx=0;entryDy=0;startArrow=none;endArrow=block;endFill=1;endSize=8;strokeWidth=1.8;strokeColor=#9E96B8;html=1;fontFamily=Segoe UI,Arial,sans-serif;fontSize=11;fontStyle=1;fontColor=#9E96B8;labelBackgroundColor=#111016;">
+            <mxGeometry relative="1" as="geometry" x="0.0">
+              <Array as="points">
+                <mxPoint x="1894" y="739" />
+                <mxPoint x="1894" y="550" />
+              </Array>
+              <mxPoint x="0" y="0" as="offset" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object id="e_win_del" label="all lines done" tooltip="slot-machine/slotmachine.py:92,102,119: After all selected rows finish, returns accumulated winnings and 1-based winninglines.">
+          <mxCell parent="Connections" edge="1" source="s_win" target="s_delta" style="edgeStyle=orthogonalEdgeStyle;rounded=1;jettySize=auto;orthogonalLoop=1;exitX=0.5;exitY=1.0;exitDx=0;exitDy=0;entryX=0.25;entryY=0.0;entryDx=0;entryDy=0;startArrow=none;endArrow=block;endFill=1;endSize=8;strokeWidth=1.8;strokeColor=#4ADE80;html=1;fontFamily=Segoe UI,Arial,sans-serif;fontSize=11;fontStyle=1;fontColor=#4ADE80;labelBackgroundColor=#111016;">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points">
+                <mxPoint x="1533" y="840" />
+                <mxPoint x="1546" y="840" />
+              </Array>
+              <mxPoint x="-46" y="0" as="offset" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object id="e_mis_del" label="all lines done" tooltip="slot-machine/slotmachine.py:92,102,119: After all selected rows finish, returns accumulated tuple to spin().">
+          <mxCell parent="Connections" edge="1" source="s_miss" target="s_delta" style="edgeStyle=orthogonalEdgeStyle;rounded=1;jettySize=auto;orthogonalLoop=1;exitX=0.5;exitY=1.0;exitDx=0;exitDy=0;entryX=0.75;entryY=0.0;entryDx=0;entryDy=0;startArrow=none;endArrow=block;endFill=1;endSize=8;strokeWidth=1.8;strokeColor=#9E96B8;html=1;fontFamily=Segoe UI,Arial,sans-serif;fontSize=11;fontStyle=1;fontColor=#9E96B8;labelBackgroundColor=#111016;">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points">
+                <mxPoint x="1759" y="840" />
+                <mxPoint x="1746" y="840" />
+              </Array>
+              <mxPoint x="46" y="0" as="offset" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object id="e_del_pr" label="balance += winnings - totalbet" tooltip="slot-machine/slotmachine.py:122,131: Returns net delta to main() which updates balance and repeats outer loop.">
+          <mxCell parent="Connections" edge="1" source="s_delta" target="s_prompt" style="edgeStyle=orthogonalEdgeStyle;rounded=1;jettySize=auto;orthogonalLoop=1;exitX=0.5;exitY=1.0;exitDx=0;exitDy=0;entryX=0.0;entryY=0.5;entryDx=0;entryDy=0;startArrow=none;endArrow=block;endFill=1;endSize=8;strokeWidth=1.8;strokeColor=#A78BFA;html=1;fontFamily=Segoe UI,Arial,sans-serif;fontSize=11;fontStyle=1;fontColor=#A78BFA;labelBackgroundColor=#111016;">
+            <mxGeometry relative="1" as="geometry" x="-0.2">
+              <Array as="points">
+                <mxPoint x="1646" y="1142" />
+                <mxPoint x="28" y="1142" />
+                <mxPoint x="28" y="548" />
+              </Array>
+              <mxPoint x="0" y="-12" as="offset" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="cleanup_seq" name="Folder Cleanup Sequence">
+    <mxGraphModel pageWidth="1780" pageHeight="1116" grid="0" page="1" background="#111016" adaptiveColors="none" dx="0" dy="0" gridSize="8" guides="1" tooltips="1" connect="1" arrows="1">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="Boundaries" value="Boundaries" parent="0" />
+        <mxCell id="Lifelines" value="Lifelines" parent="0" />
+        <mxCell id="Messages" value="Messages" parent="0" />
+        <mxCell id="Actors" value="Actors" parent="0" />
+        <mxCell id="Navigation" value="Navigation" parent="0" />
+        <object id="title" label="Python Projects (19664b0d55c1)   /   Folder Cleanup Sequence" tooltip="folder-cleanup/cleanup.py:1-60: Full message sequence, phase boundaries, per-path TOCTOU window, and dead-code callouts.">
+          <mxCell parent="Navigation" vertex="1" style="rounded=0;align=left;whiteSpace=wrap;html=0;verticalAlign=middle;spacing=2;fillColor=none;strokeColor=none;fontFamily=Segoe UI,Arial,sans-serif;fontStyle=1;fontSize=22;fontColor=#F5F3FA;">
+            <mxGeometry x="36" y="18" width="1520" height="40" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="caption" label="folder-cleanup/cleanup.py:1-60 - Temporal sequence across operator, main(), scan/remove helpers, and local filesystem (per-path TOCTOU &amp; permanent unlink)" tooltip="folder-cleanup/cleanup.py:1-60: Full message sequence, phase boundaries, per-path TOCTOU window, and dead-code callouts.">
+          <mxCell parent="Navigation" vertex="1" style="rounded=0;align=left;whiteSpace=wrap;html=0;verticalAlign=middle;spacing=2;fillColor=none;strokeColor=none;fontFamily=Segoe UI,Arial,sans-serif;fontStyle=0;fontSize=12.5;fontColor=#ADA6BF;">
+            <mxGeometry x="36" y="58" width="1520" height="30" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="back_overview" label="&lt;b style='font-size:12px;color:#C4B5FD'&gt;&amp;larr; Overview&lt;/b&gt;" tooltip="Return to overview page" link="data:page/id,overview">
+          <mxCell parent="Navigation" vertex="1" style="rounded=1;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=6;fillColor=#231D36;strokeColor=#A78BFA;strokeWidth=1.6;fontFamily=Segoe UI,Arial,sans-serif;fontSize=12;fontColor=#C4B5FD;absoluteArcSize=1;arcSize=16;">
+            <mxGeometry x="1576" y="22" width="168" height="36" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="band_1" label="&lt;b style='font-size:12px;color:#C4B5FD'&gt;Phase 1: Guard, Validate &amp;amp; Scan&#10;(:13-24,30-44,59-60; race opens)&lt;/b&gt;" tooltip="folder-cleanup/cleanup.py:13-24,30-44,59-60: __main__ guard (:59-60), path directory check (:36-38), and recursive os.walk allowlist scan (:17-22) where each queued path's TOCTOU window begins.">
+          <mxCell parent="Boundaries" vertex="1" style="rounded=1;dashed=1;dashPattern=8 5;whiteSpace=wrap;html=1;container=1;collapsible=0;align=left;verticalAlign=top;spacingLeft=12;spacingRight=12;spacingTop=8;fillColor=#161522;strokeColor=#3A3552;strokeWidth=1.5;fontFamily=Segoe UI,Arial,sans-serif;fontSize=12;fontColor=#C4B5FD;absoluteArcSize=1;arcSize=24;">
+            <mxGeometry x="36" y="196" width="1384" height="304" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="band_2" label="&lt;b style='font-size:12px;color:#FBBF24'&gt;Phase 2: Preview &amp;amp; Confirm&#10;(:46-57; race stays open)&lt;/b&gt;" tooltip="folder-cleanup/cleanup.py:46-57: Displays queued paths and MiB sum while waiting for 'yes'; the per-path TOCTOU window opened during scan (:17-22) stays open through confirmation.">
+          <mxCell parent="Boundaries" vertex="1" style="rounded=1;dashed=1;dashPattern=8 5;whiteSpace=wrap;html=1;container=1;collapsible=0;align=left;verticalAlign=top;spacingLeft=12;spacingRight=12;spacingTop=8;fillColor=#211A14;strokeColor=#5C4024;strokeWidth=1.5;fontFamily=Segoe UI,Arial,sans-serif;fontSize=12;fontColor=#FBBF24;absoluteArcSize=1;arcSize=24;">
+            <mxGeometry x="36" y="518" width="1384" height="232" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="band_3" label="&lt;b style='font-size:12px;color:#FB7185'&gt;Phase 3: Permanent Removal&#10;(:26-28,53-55; ends per unlink)&lt;/b&gt;" tooltip="folder-cleanup/cleanup.py:26-28,53-55: Sequential irreversible os.remove() loop with no rollback; each individual unlink at :28 ends that path's TOCTOU window.">
+          <mxCell parent="Boundaries" vertex="1" style="rounded=1;dashed=1;dashPattern=8 5;whiteSpace=wrap;html=1;container=1;collapsible=0;align=left;verticalAlign=top;spacingLeft=12;spacingRight=12;spacingTop=8;fillColor=#241318;strokeColor=#6B2737;strokeWidth=1.5;fontFamily=Segoe UI,Arial,sans-serif;fontSize=12;fontColor=#FB7185;absoluteArcSize=1;arcSize=24;">
+            <mxGeometry x="36" y="768" width="1384" height="296" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="lf_op" label="&lt;b style='font-size:13px;color:#F5F3FA'&gt;Operator Console&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:10.5px;color:#FCD34D;font-family:Consolas,monospace'&gt;stdin / stdout (:33,51)&lt;/span&gt;" tooltip="folder-cleanup/cleanup.py:33-57: Interactive console operator supplying directory path and 'yes'/'no' confirmation.">
+          <mxCell parent="Actors" vertex="1" style="rounded=1;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=6;fillColor=#1F1E26;strokeColor=#7E7A91;strokeWidth=1.6;fontFamily=Segoe UI,Arial,sans-serif;fontSize=12;fontColor=#ECEAF5;absoluteArcSize=1;arcSize=16;">
+            <mxGeometry x="235" y="112" width="210" height="66" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="lf_op_line" label="" tooltip="folder-cleanup/cleanup.py:33-57: Interactive console operator supplying directory path and 'yes'/'no' confirmation.">
+          <mxCell parent="Lifelines" edge="1" style="endArrow=none;dashed=1;dashPattern=6 5;strokeColor=#44546A;strokeWidth=1.5;">
+            <mxGeometry relative="1" as="geometry">
+              <mxPoint x="340" y="178" as="sourcePoint" />
+              <mxPoint x="340" y="1076" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object id="lf_main" label="&lt;b style='font-size:13px;color:#F5F3FA'&gt;main() Controller&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:10.5px;color:#FCD34D;font-family:Consolas,monospace'&gt;folder-cleanup/cleanup.py:30-60&lt;/span&gt;" tooltip="folder-cleanup/cleanup.py:30-60: Guarded by __main__ (:59-60); defines 8-ext allowlist, validates path, previews, confirms, and triggers removal.">
+          <mxCell parent="Actors" vertex="1" style="rounded=1;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=6;fillColor=#221C35;strokeColor=#A78BFA;strokeWidth=1.6;fontFamily=Segoe UI,Arial,sans-serif;fontSize=12;fontColor=#F5F3FF;absoluteArcSize=1;arcSize=16;">
+            <mxGeometry x="532" y="112" width="236" height="66" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="lf_main_line" label="" tooltip="folder-cleanup/cleanup.py:30-60: Guarded by __main__ (:59-60); defines 8-ext allowlist, validates path, previews, confirms, and triggers removal.">
+          <mxCell parent="Lifelines" edge="1" style="endArrow=none;dashed=1;dashPattern=6 5;strokeColor=#44546A;strokeWidth=1.5;">
+            <mxGeometry relative="1" as="geometry">
+              <mxPoint x="650" y="178" as="sourcePoint" />
+              <mxPoint x="650" y="1076" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object id="lf_help" label="&lt;b style='font-size:13px;color:#F5F3FA'&gt;clean_folder / remove_files&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:10.5px;color:#FCD34D;font-family:Consolas,monospace'&gt;folder-cleanup/cleanup.py:13-28&lt;/span&gt;" tooltip="folder-cleanup/cleanup.py:13-28: clean_folder() scans recursively; remove_files() unlinks queued paths sequentially.">
+          <mxCell parent="Actors" vertex="1" style="rounded=1;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=6;fillColor=#2B2114;strokeColor=#F59E0B;strokeWidth=1.6;fontFamily=Segoe UI,Arial,sans-serif;fontSize=12;fontColor=#FFFBEB;absoluteArcSize=1;arcSize=16;">
+            <mxGeometry x="855" y="112" width="240" height="66" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="lf_help_line" label="" tooltip="folder-cleanup/cleanup.py:13-28: clean_folder() scans recursively; remove_files() unlinks queued paths sequentially.">
+          <mxCell parent="Lifelines" edge="1" style="endArrow=none;dashed=1;dashPattern=6 5;strokeColor=#44546A;strokeWidth=1.5;">
+            <mxGeometry relative="1" as="geometry">
+              <mxPoint x="975" y="178" as="sourcePoint" />
+              <mxPoint x="975" y="1076" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object id="lf_fs" label="&lt;b style='font-size:13px;color:#F5F3FA'&gt;Local Filesystem (os)&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:10.5px;color:#FCD34D;font-family:Consolas,monospace'&gt;folder-cleanup/cleanup.py:1,17-28,36&lt;/span&gt;" tooltip="folder-cleanup/cleanup.py:1,17-28,36: OS directory tree accessed via os.path.isdir, os.walk, os.path.getsize, and os.remove.">
+          <mxCell parent="Actors" vertex="1" style="rounded=1;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=6;fillColor=#162922;strokeColor=#34D399;strokeWidth=1.6;fontFamily=Segoe UI,Arial,sans-serif;fontSize=12;fontColor=#ECFDF5;absoluteArcSize=1;arcSize=16;">
+            <mxGeometry x="1153" y="112" width="264" height="66" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="lf_fs_line" label="" tooltip="folder-cleanup/cleanup.py:1,17-28,36: OS directory tree accessed via os.path.isdir, os.walk, os.path.getsize, and os.remove.">
+          <mxCell parent="Lifelines" edge="1" style="endArrow=none;dashed=1;dashPattern=6 5;strokeColor=#44546A;strokeWidth=1.5;">
+            <mxGeometry relative="1" as="geometry">
+              <mxPoint x="1285" y="178" as="sourcePoint" />
+              <mxPoint x="1285" y="1076" as="targetPoint" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object id="m1" label="1. __main__ (:59-60) -&amp;gt; main(); enter path (:33)" tooltip="folder-cleanup/cleanup.py:33,59-60: __main__ guard (:59-60) invokes main() which prompts for folder path (no quote stripping).">
+          <mxCell parent="Messages" edge="1" style="endArrow=block;endFill=1;endSize=8;strokeWidth=1.8;strokeColor=#A78BFA;html=1;fontFamily=Segoe UI,Arial,sans-serif;fontSize=11.5;fontColor=#F5F3FA;fontStyle=1;labelBackgroundColor=#111016;verticalAlign=bottom;spacingBottom=4;">
+            <mxGeometry relative="1" as="geometry">
+              <mxPoint x="340" y="238" as="sourcePoint" />
+              <mxPoint x="650" y="238" as="targetPoint" />
+              <mxPoint x="0" y="-12" as="offset" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object id="m2" label="2. os.path.isdir(path) (:36)  [False -&amp;gt; print error &amp;amp; return]" tooltip="folder-cleanup/cleanup.py:36-38: Evaluates if not os.path.isdir(path); when False (guard True), prints 'The path {path} does not exist.' and returns.">
+          <mxCell parent="Messages" edge="1" style="endArrow=block;endFill=1;endSize=8;strokeWidth=1.8;strokeColor=#F59E0B;html=1;fontFamily=Segoe UI,Arial,sans-serif;fontSize=11.5;fontColor=#F5F3FA;fontStyle=0;labelBackgroundColor=#111016;verticalAlign=bottom;spacingBottom=4;">
+            <mxGeometry relative="1" as="geometry">
+              <mxPoint x="650" y="290" as="sourcePoint" />
+              <mxPoint x="1285" y="290" as="targetPoint" />
+              <mxPoint x="0" y="-12" as="offset" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object id="m3" label="3. clean_folder(path, 8 lowercase approved_exts)" tooltip="folder-cleanup/cleanup.py:31,40: Passes hardcoded allowlist ['.jpg','.doc','.docx','.xlsx','.xls','.pdf','.jpeg','.png'].">
+          <mxCell parent="Messages" edge="1" style="endArrow=block;endFill=1;endSize=8;strokeWidth=1.8;strokeColor=#A78BFA;html=1;fontFamily=Segoe UI,Arial,sans-serif;fontSize=11.5;fontColor=#F5F3FA;fontStyle=0;labelBackgroundColor=#111016;verticalAlign=bottom;spacingBottom=4;">
+            <mxGeometry relative="1" as="geometry">
+              <mxPoint x="650" y="342" as="sourcePoint" />
+              <mxPoint x="975" y="342" as="targetPoint" />
+              <mxPoint x="0" y="-12" as="offset" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object id="m4" label="4. os.walk(:17); unmatched only&lt;br/&gt;-&amp;gt; append(:21) &amp;amp; getsize(:22)" tooltip="folder-cleanup/cleanup.py:17-22: os.walk(path) skips unreadable dirs silently (onerror=None). Only filenames failing endswith() reach os.path.join (preserving relative root), append (:21, race starts), and os.path.getsize (:22); retained broken symlinks are skipped.">
+          <mxCell parent="Messages" edge="1" style="endArrow=block;endFill=1;endSize=8;strokeWidth=1.8;strokeColor=#34D399;html=1;fontFamily=Segoe UI,Arial,sans-serif;fontSize=11.5;fontColor=#F5F3FA;fontStyle=0;labelBackgroundColor=#111016;verticalAlign=bottom;spacingBottom=4;">
+            <mxGeometry relative="1" as="geometry">
+              <mxPoint x="975" y="404" as="sourcePoint" />
+              <mxPoint x="1285" y="404" as="targetPoint" />
+              <mxPoint x="0" y="-12" as="offset" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object id="m5" label="5. Return (files_to_remove, total_size)&lt;br/&gt;[len(files_to_remove) == 0 -&amp;gt; return]" tooltip="folder-cleanup/cleanup.py:24,42-44: Returns candidate list and byte sum; main() tests len(files_to_remove) == 0 (:42), so a nonempty list of 0-byte files still prompts.">
+          <mxCell parent="Messages" edge="1" style="endArrow=block;endFill=1;endSize=8;dashed=1;dashPattern=6 4;strokeWidth=1.8;strokeColor=#9E96B8;html=1;fontFamily=Segoe UI,Arial,sans-serif;fontSize=11.5;fontColor=#F5F3FA;fontStyle=0;labelBackgroundColor=#111016;verticalAlign=bottom;spacingBottom=4;">
+            <mxGeometry relative="1" as="geometry">
+              <mxPoint x="975" y="472" as="sourcePoint" />
+              <mxPoint x="650" y="472" as="targetPoint" />
+              <mxPoint x="0" y="-12" as="offset" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object id="m6" label="6. Print queued paths + total_size/1048576 ('MB')" tooltip="folder-cleanup/cleanup.py:46-49: Lists every queued path and prints binary MiB formatted to 2 decimals labeled 'MB'.">
+          <mxCell parent="Messages" edge="1" style="endArrow=block;endFill=1;endSize=8;strokeWidth=1.8;strokeColor=#FBBF24;html=1;fontFamily=Segoe UI,Arial,sans-serif;fontSize=11.5;fontColor=#F5F3FA;fontStyle=0;labelBackgroundColor=#111016;verticalAlign=bottom;spacingBottom=4;">
+            <mxGeometry relative="1" as="geometry">
+              <mxPoint x="650" y="562" as="sourcePoint" />
+              <mxPoint x="340" y="562" as="targetPoint" />
+              <mxPoint x="0" y="-12" as="offset" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object id="m7" label="7. confirm = input('Do you want to proceed? (yes/no): ')" tooltip="folder-cleanup/cleanup.py:51: Blocks waiting for operator confirmation while each queued path's TOCTOU window remains open.">
+          <mxCell parent="Messages" edge="1" style="endArrow=block;endFill=1;endSize=8;strokeWidth=1.8;strokeColor=#FBBF24;html=1;fontFamily=Segoe UI,Arial,sans-serif;fontSize=11.5;fontColor=#F5F3FA;fontStyle=1;labelBackgroundColor=#111016;verticalAlign=bottom;spacingBottom=4;">
+            <mxGeometry relative="1" as="geometry">
+              <mxPoint x="340" y="618" as="sourcePoint" />
+              <mxPoint x="650" y="618" as="targetPoint" />
+              <mxPoint x="0" y="-12" as="offset" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object id="m8" label="8. confirm.lower() == 'yes' ? (:53)&#10;No (or padded ' yes ') -&amp;gt; 'Cleanup cancelled.' (:57)" tooltip="folder-cleanup/cleanup.py:53,57: Exact 3-char lowercase match without .strip(); any other input prints 'Cleanup cancelled.' and exits.">
+          <mxCell parent="Messages" edge="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;endArrow=block;endFill=1;endSize=7;strokeWidth=1.6;strokeColor=#FBBF24;html=1;align=left;spacingLeft=6;fontFamily=Segoe UI,Arial,sans-serif;fontSize=11;fontColor=#DCE6F2;labelBackgroundColor=#111016;">
+            <mxGeometry relative="1" as="geometry">
+              <mxPoint x="650" y="664" as="sourcePoint" />
+              <mxPoint x="650" y="712" as="targetPoint" />
+              <Array as="points">
+                <mxPoint x="704" y="664" />
+                <mxPoint x="704" y="712" />
+              </Array>
+              <mxPoint x="8" y="0" as="offset" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object id="m9" label="9. If 'yes': remove_files(files_to_remove) (:53-54)" tooltip="folder-cleanup/cleanup.py:53-54: Dispatches queued list to remove_files() without re-verifying file identity.">
+          <mxCell parent="Messages" edge="1" style="endArrow=block;endFill=1;endSize=8;strokeWidth=1.8;strokeColor=#FB7185;html=1;fontFamily=Segoe UI,Arial,sans-serif;fontSize=11.5;fontColor=#F5F3FA;fontStyle=1;labelBackgroundColor=#111016;verticalAlign=bottom;spacingBottom=4;">
+            <mxGeometry relative="1" as="geometry">
+              <mxPoint x="650" y="814" as="sourcePoint" />
+              <mxPoint x="975" y="814" as="targetPoint" />
+              <mxPoint x="0" y="-12" as="offset" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object id="m10" label="10. Loop: os.remove(file) (:27-28)&lt;br/&gt;[ends each path's TOCTOU race]" tooltip="folder-cleanup/cleanup.py:26-28: Unlinks each queued path permanently without try/except, recycle bin, rollback, or log; each os.remove() closes that path's TOCTOU window.">
+          <mxCell parent="Messages" edge="1" style="endArrow=block;endFill=1;endSize=8;strokeWidth=1.8;strokeColor=#FB7185;html=1;fontFamily=Segoe UI,Arial,sans-serif;fontSize=11.5;fontColor=#F5F3FA;fontStyle=1;labelBackgroundColor=#111016;verticalAlign=bottom;spacingBottom=4;">
+            <mxGeometry relative="1" as="geometry">
+              <mxPoint x="975" y="878" as="sourcePoint" />
+              <mxPoint x="1285" y="878" as="targetPoint" />
+              <mxPoint x="0" y="-12" as="offset" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object id="m11" label="11. Error aborts loop (no rollback):&lt;br/&gt;1st fails -&amp;gt; 0 deleted; later -&amp;gt; partial" tooltip="folder-cleanup/cleanup.py:27-28: Unhandled PermissionError/FileNotFoundError/OSError terminates the loop immediately (step 12 is not reached). First-path failure leaves 0 script removals; later failure leaves prior removals permanent.">
+          <mxCell parent="Messages" edge="1" style="endArrow=block;endFill=1;endSize=8;dashed=1;dashPattern=6 4;strokeWidth=1.8;strokeColor=#FBBF24;html=1;fontFamily=Segoe UI,Arial,sans-serif;fontSize=11.5;fontColor=#F5F3FA;fontStyle=0;labelBackgroundColor=#111016;verticalAlign=bottom;spacingBottom=4;">
+            <mxGeometry relative="1" as="geometry">
+              <mxPoint x="1285" y="954" as="sourcePoint" />
+              <mxPoint x="975" y="954" as="targetPoint" />
+              <mxPoint x="0" y="-12" as="offset" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object id="m12" label="12. Only if loop finishes: print 'Cleanup complete.' (:55)" tooltip="folder-cleanup/cleanup.py:55: Reached only when all os.remove() calls succeed without raising; empty directories remain intact.">
+          <mxCell parent="Messages" edge="1" style="endArrow=block;endFill=1;endSize=8;strokeWidth=1.8;strokeColor=#4ADE80;html=1;fontFamily=Segoe UI,Arial,sans-serif;fontSize=11.5;fontColor=#F5F3FA;fontStyle=0;labelBackgroundColor=#111016;verticalAlign=bottom;spacingBottom=4;">
+            <mxGeometry relative="1" as="geometry">
+              <mxPoint x="650" y="1024" as="sourcePoint" />
+              <mxPoint x="340" y="1024" as="targetPoint" />
+              <mxPoint x="0" y="-12" as="offset" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object id="c_haz1" label="&lt;span style='font-size:10px;font-weight:700;color:#E3B341;letter-spacing:0.4px'&gt;DATA LOSS RISK&lt;/span&gt;&lt;br/&gt;&lt;b style='font-size:13px;color:#F5F3FA'&gt;Allowlist &amp;amp; Source README Mismatch&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:11.5px;color:#C9D6E3'&gt;Source README.md:12 @ 19664b0d55c1 falsely&lt;br/&gt;calls script &amp;#x27;file organizer by extension&amp;#x27;.&lt;br/&gt;Case-sensitive endswith() keeps only:&lt;br/&gt;.jpg .doc .docx .xlsx .xls .pdf .jpeg .png&lt;br/&gt;Uppercase .JPG / .PNG / .PDF are DELETED.&lt;/span&gt;&lt;br/&gt;&lt;span style='font-size:10.5px;color:#FCD34D;font-family:Consolas,monospace'&gt;cleanup.py:19,31 | README.md:12 @ 19664b0d55c1&lt;/span&gt;" tooltip="folder-cleanup/cleanup.py:19,31 and source README.md:12 at 19664b0d55c1: Misleading documentation and case-sensitive suffix filter risk permanent data loss.">
+          <mxCell parent="Actors" vertex="1" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=10;spacingTop=4;spacingBottom=4;fillColor=#3B1820;strokeColor=#FB7185;strokeWidth=1.6;fontFamily=Segoe UI,Arial,sans-serif;fontSize=12;fontColor=#FFF1F2;absoluteArcSize=1;arcSize=16;">
+            <mxGeometry x="1446" y="196" width="298" height="224" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="c_haz2" label="&lt;span style='font-size:10px;font-weight:700;color:#E3B341;letter-spacing:0.4px'&gt;I/O &amp;amp; RACE HAZARDS&lt;/span&gt;&lt;br/&gt;&lt;b style='font-size:13px;color:#F5F3FA'&gt;TOCTOU &amp;amp; Unhandled I/O Faults&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:11.5px;color:#C9D6E3'&gt;- Per-path race: scan (:17-22) until&lt;br/&gt;  each os.remove (:28); no re-check&lt;br/&gt;- Only unmatched reach getsize (:22);&lt;br/&gt;  retained broken symlink is skipped&lt;br/&gt;- Unreadable dirs skipped silently (:17)&lt;br/&gt;- os.path.join (:20) keeps relative roots&lt;br/&gt;- Quoted path fails os.path.isdir (:36)&lt;br/&gt;- No rollback in code; backup is external&lt;/span&gt;&lt;br/&gt;&lt;span style='font-size:10.5px;color:#FCD34D;font-family:Consolas,monospace'&gt;folder-cleanup/cleanup.py:17-28,36,51&lt;/span&gt;" tooltip="folder-cleanup/cleanup.py:17-28,36,51: Unmatched symlinks follow target in getsize() but unlink directory entry in os.remove(); unreadable dirs are silently skipped by os.walk; no rollback is implemented.">
+          <mxCell parent="Actors" vertex="1" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=10;spacingTop=4;spacingBottom=4;fillColor=#362212;strokeColor=#FB923C;strokeWidth=1.6;fontFamily=Segoe UI,Arial,sans-serif;fontSize=12;fontColor=#FFF7ED;absoluteArcSize=1;arcSize=16;">
+            <mxGeometry x="1446" y="448" width="298" height="292" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="c_dead" label="&lt;span style='font-size:10px;font-weight:700;color:#E3B341;letter-spacing:0.4px'&gt;DEAD CODE&lt;/span&gt;&lt;br/&gt;&lt;b style='font-size:13px;color:#F5F3FA'&gt;Unused Code in cleanup.py&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:11.5px;color:#C9D6E3'&gt;- Unused import: shutil (line 2)&lt;br/&gt;- Unused import: pathlib.Path (line 3)&lt;br/&gt;- Unused function: get_size(path) (5-11)&lt;br/&gt;  shadows its path parameter at line 7&lt;br/&gt;- Empty directories are left intact&lt;/span&gt;&lt;br/&gt;&lt;span style='font-size:10.5px;color:#FCD34D;font-family:Consolas,monospace'&gt;folder-cleanup/cleanup.py:2-11&lt;/span&gt;" tooltip="folder-cleanup/cleanup.py:2-11: shutil, Path, and get_size() are never referenced by main(), clean_folder(), or remove_files().">
+          <mxCell parent="Actors" vertex="1" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=10;spacingTop=4;spacingBottom=4;fillColor=#1F1E26;strokeColor=#7E7A91;strokeWidth=1.6;fontFamily=Segoe UI,Arial,sans-serif;fontSize=12;fontColor=#ECEAF5;absoluteArcSize=1;arcSize=16;">
+            <mxGeometry x="1446" y="768" width="298" height="224" as="geometry" />
+          </mxCell>
+        </object>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="calc_conv_dec" name="Calc &amp; Converter Decisions">
+    <mxGraphModel pageWidth="1760" pageHeight="1130" grid="0" page="1" background="#111016" adaptiveColors="none" dx="0" dy="0" gridSize="8" guides="1" tooltips="1" connect="1" arrows="1">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="Boundaries" value="Boundaries" parent="0" />
+        <mxCell id="Connections" value="Connections" parent="0" />
+        <mxCell id="Nodes" value="Nodes" parent="0" />
+        <mxCell id="Navigation" value="Navigation" parent="0" />
+        <object id="title" label="Python Projects (19664b0d55c1)   /   Calculator &amp; Converter Decision Trees" tooltip="calc/calc.py:1-30 and weight-conversion/Converter.py:1-9 side-by-side decision trees.">
+          <mxCell parent="Navigation" vertex="1" style="rounded=0;align=left;whiteSpace=wrap;html=0;verticalAlign=middle;spacing=2;fillColor=none;strokeColor=none;fontFamily=Segoe UI,Arial,sans-serif;fontStyle=1;fontSize=22;fontColor=#F5F3FA;">
+            <mxGeometry x="36" y="18" width="1500" height="40" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="caption" label="Exact evaluation order, branch predicates, limits, and unhandled fault paths in calc/calc.py:1-30 and weight-conversion/Converter.py:1-9" tooltip="calc/calc.py:1-30 and weight-conversion/Converter.py:1-9 side-by-side decision trees.">
+          <mxCell parent="Navigation" vertex="1" style="rounded=0;align=left;whiteSpace=wrap;html=0;verticalAlign=middle;spacing=2;fillColor=none;strokeColor=none;fontFamily=Segoe UI,Arial,sans-serif;fontStyle=0;fontSize=12.5;fontColor=#ADA6BF;">
+            <mxGeometry x="36" y="58" width="1500" height="30" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="back_overview" label="&lt;b style='font-size:12px;color:#C4B5FD'&gt;&amp;larr; Overview&lt;/b&gt;" tooltip="Return to overview page" link="data:page/id,overview">
+          <mxCell parent="Navigation" vertex="1" style="rounded=1;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=6;fillColor=#231D36;strokeColor=#A78BFA;strokeWidth=1.6;fontFamily=Segoe UI,Arial,sans-serif;fontSize=12;fontColor=#C4B5FD;absoluteArcSize=1;arcSize=16;">
+            <mxGeometry x="1556" y="22" width="168" height="36" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="b_calc" label="&lt;b style='font-size:12px;color:#9E96B8'&gt;Calculator Decision Tree (calc/calc.py:1-30)&lt;/b&gt;" tooltip="calc/calc.py:1-30: Six sequential predicates (+, -, *, /, second != 0, result is not None) with top-level execution on import.">
+          <mxCell parent="Boundaries" vertex="1" style="rounded=1;dashed=1;dashPattern=8 5;whiteSpace=wrap;html=1;container=1;collapsible=0;align=left;verticalAlign=top;spacingLeft=12;spacingRight=12;spacingTop=8;fillColor=#171520;strokeColor=#322E44;strokeWidth=1.5;fontFamily=Segoe UI,Arial,sans-serif;fontSize=12;fontColor=#9E96B8;absoluteArcSize=1;arcSize=24;">
+            <mxGeometry x="36" y="104" width="1044" height="996" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="b_conv" label="&lt;b style='font-size:12px;color:#9E96B8'&gt;Weight Converter Decision Tree (weight-conversion/Converter.py:1-9)&lt;/b&gt;" tooltip="weight-conversion/Converter.py:1-9: Binary unit predicate (unit.upper() == 'K') with catch-all else fallback and delayed float conversion.">
+          <mxCell parent="Boundaries" vertex="1" style="rounded=1;dashed=1;dashPattern=8 5;whiteSpace=wrap;html=1;container=1;collapsible=0;align=left;verticalAlign=top;spacingLeft=12;spacingRight=12;spacingTop=8;fillColor=#171520;strokeColor=#322E44;strokeWidth=1.5;fontFamily=Segoe UI,Arial,sans-serif;fontSize=12;fontColor=#9E96B8;absoluteArcSize=1;arcSize=24;">
+            <mxGeometry x="1112" y="104" width="616" height="996" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="c_in" label="&lt;span style='font-size:10px;font-weight:700;color:#E3B341;letter-spacing:0.4px'&gt;NO __main__ GUARD&lt;/span&gt;&lt;br/&gt;&lt;b style='font-size:13px;color:#F5F3FA'&gt;Read 3 Sequential Prompts&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:11.5px;color:#C9D6E3'&gt;1. first = float(input(&amp;quot;First: &amp;quot;))&lt;br/&gt;2. operation = input(&amp;quot;Operation (+, -, *, /): &amp;quot;)&lt;br/&gt;3. second = float(input(&amp;quot;Second: &amp;quot;))&lt;/span&gt;&lt;br/&gt;&lt;span style='font-size:10.5px;color:#FCD34D;font-family:Consolas,monospace'&gt;calc/calc.py:2,5,8&lt;/span&gt;" tooltip="calc/calc.py:2,5,8: Top-level prompts execute immediately on launch or import; second is parsed to float before operation is checked.">
+          <mxCell parent="Nodes" vertex="1" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=10;spacingTop=4;spacingBottom=4;fillColor=#2B2114;strokeColor=#F59E0B;strokeWidth=1.6;fontFamily=Segoe UI,Arial,sans-serif;fontSize=12;fontColor=#FFFBEB;absoluteArcSize=1;arcSize=16;">
+            <mxGeometry x="64" y="144" width="344" height="114" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="c_valerr" label="&lt;span style='font-size:10px;font-weight:700;color:#E3B341;letter-spacing:0.4px'&gt;CRASH PATH&lt;/span&gt;&lt;br/&gt;&lt;b style='font-size:13px;color:#F5F3FA'&gt;Unhandled ValueError&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:11.5px;color:#C9D6E3'&gt;Non-numeric first or second crashes&lt;br/&gt;No try/except; EOF/Ctrl+C unhandled&lt;/span&gt;&lt;br/&gt;&lt;span style='font-size:10.5px;color:#FCD34D;font-family:Consolas,monospace'&gt;calc/calc.py:2,8&lt;/span&gt;" tooltip="calc/calc.py:2,8: float() raises unhandled ValueError on invalid text; line 8 crashes even when operation at line 5 was invalid.">
+          <mxCell parent="Nodes" vertex="1" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=10;spacingTop=4;spacingBottom=4;fillColor=#3B1820;strokeColor=#FB7185;strokeWidth=1.6;fontFamily=Segoe UI,Arial,sans-serif;fontSize=12;fontColor=#FFF1F2;absoluteArcSize=1;arcSize=16;">
+            <mxGeometry x="512" y="152" width="260" height="98" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="d_add" label="&lt;b style='font-size:13px;color:#F5F3FA'&gt;operation == &amp;quot;+&amp;quot; ?&lt;/b&gt;" tooltip="calc/calc.py:12: Exact match for '+' (no whitespace stripping).">
+          <mxCell parent="Nodes" vertex="1" style="shape=rhombus;perimeter=rhombusPerimeter;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=6;fillColor=#331E33;strokeColor=#E879F9;strokeWidth=1.6;fontFamily=Segoe UI,Arial,sans-serif;fontSize=12;fontColor=#FDF4FF;">
+            <mxGeometry x="124" y="294" width="224" height="84" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="c_add" label="&lt;b style='font-size:13px;color:#F5F3FA'&gt;Addition&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:11.5px;color:#C9D6E3'&gt;result = first + second&lt;/span&gt;&lt;br/&gt;&lt;span style='font-size:10.5px;color:#FCD34D;font-family:Consolas,monospace'&gt;calc/calc.py:13&lt;/span&gt;" tooltip="calc/calc.py:13: Computes floating-point sum of first and second (accepts second == 0).">
+          <mxCell parent="Nodes" vertex="1" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=10;spacingTop=4;spacingBottom=4;fillColor=#142C21;strokeColor=#4ADE80;strokeWidth=1.6;fontFamily=Segoe UI,Arial,sans-serif;fontSize=12;fontColor=#DCFCE7;absoluteArcSize=1;arcSize=16;">
+            <mxGeometry x="464" y="298" width="236" height="76" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="d_sub" label="&lt;b style='font-size:13px;color:#F5F3FA'&gt;operation == &amp;quot;-&amp;quot; ?&lt;/b&gt;" tooltip="calc/calc.py:14: Exact match for '-'.">
+          <mxCell parent="Nodes" vertex="1" style="shape=rhombus;perimeter=rhombusPerimeter;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=6;fillColor=#331E33;strokeColor=#E879F9;strokeWidth=1.6;fontFamily=Segoe UI,Arial,sans-serif;fontSize=12;fontColor=#FDF4FF;">
+            <mxGeometry x="124" y="410" width="224" height="84" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="c_sub" label="&lt;b style='font-size:13px;color:#F5F3FA'&gt;Subtraction&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:11.5px;color:#C9D6E3'&gt;result = first - second&lt;/span&gt;&lt;br/&gt;&lt;span style='font-size:10.5px;color:#FCD34D;font-family:Consolas,monospace'&gt;calc/calc.py:15&lt;/span&gt;" tooltip="calc/calc.py:15: Computes floating-point difference first - second (accepts second == 0).">
+          <mxCell parent="Nodes" vertex="1" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=10;spacingTop=4;spacingBottom=4;fillColor=#142C21;strokeColor=#4ADE80;strokeWidth=1.6;fontFamily=Segoe UI,Arial,sans-serif;fontSize=12;fontColor=#DCFCE7;absoluteArcSize=1;arcSize=16;">
+            <mxGeometry x="464" y="414" width="236" height="76" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="d_mul" label="&lt;b style='font-size:13px;color:#F5F3FA'&gt;operation == &amp;quot;*&amp;quot; ?&lt;/b&gt;" tooltip="calc/calc.py:16: Exact match for '*'.">
+          <mxCell parent="Nodes" vertex="1" style="shape=rhombus;perimeter=rhombusPerimeter;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=6;fillColor=#331E33;strokeColor=#E879F9;strokeWidth=1.6;fontFamily=Segoe UI,Arial,sans-serif;fontSize=12;fontColor=#FDF4FF;">
+            <mxGeometry x="124" y="526" width="224" height="84" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="c_mul" label="&lt;b style='font-size:13px;color:#F5F3FA'&gt;Multiplication&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:11.5px;color:#C9D6E3'&gt;result = first * second&lt;/span&gt;&lt;br/&gt;&lt;span style='font-size:10.5px;color:#FCD34D;font-family:Consolas,monospace'&gt;calc/calc.py:17&lt;/span&gt;" tooltip="calc/calc.py:17: Computes floating-point product first * second (accepts second == 0).">
+          <mxCell parent="Nodes" vertex="1" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=10;spacingTop=4;spacingBottom=4;fillColor=#142C21;strokeColor=#4ADE80;strokeWidth=1.6;fontFamily=Segoe UI,Arial,sans-serif;fontSize=12;fontColor=#DCFCE7;absoluteArcSize=1;arcSize=16;">
+            <mxGeometry x="464" y="530" width="236" height="76" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="d_div" label="&lt;b style='font-size:13px;color:#F5F3FA'&gt;operation == &amp;quot;/&amp;quot; ?&lt;/b&gt;" tooltip="calc/calc.py:18: Exact match for '/' leading to nested zero-divisor check.">
+          <mxCell parent="Nodes" vertex="1" style="shape=rhombus;perimeter=rhombusPerimeter;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=6;fillColor=#331E33;strokeColor=#E879F9;strokeWidth=1.6;fontFamily=Segoe UI,Arial,sans-serif;fontSize=12;fontColor=#FDF4FF;">
+            <mxGeometry x="124" y="642" width="224" height="84" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="d_zero" label="&lt;b style='font-size:13px;color:#F5F3FA'&gt;second != 0 ?&lt;/b&gt;" tooltip="calc/calc.py:19: Nested under '/' only; guards division against 0 and -0.0.">
+          <mxCell parent="Nodes" vertex="1" style="shape=rhombus;perimeter=rhombusPerimeter;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=6;fillColor=#331E33;strokeColor=#E879F9;strokeWidth=1.6;fontFamily=Segoe UI,Arial,sans-serif;fontSize=12;fontColor=#FDF4FF;">
+            <mxGeometry x="458" y="634" width="248" height="100" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="c_div" label="&lt;b style='font-size:13px;color:#F5F3FA'&gt;Division&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:11.5px;color:#C9D6E3'&gt;result = first / second&lt;/span&gt;&lt;br/&gt;&lt;span style='font-size:10.5px;color:#FCD34D;font-family:Consolas,monospace'&gt;calc/calc.py:20&lt;/span&gt;" tooltip="calc/calc.py:20: Computes floating-point quotient when second != 0.">
+          <mxCell parent="Nodes" vertex="1" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=10;spacingTop=4;spacingBottom=4;fillColor=#142C21;strokeColor=#4ADE80;strokeWidth=1.6;fontFamily=Segoe UI,Arial,sans-serif;fontSize=12;fontColor=#DCFCE7;absoluteArcSize=1;arcSize=16;">
+            <mxGeometry x="772" y="646" width="236" height="76" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="c_inv" label="&lt;span style='font-size:10px;font-weight:700;color:#E3B341;letter-spacing:0.4px'&gt;ELSE FALLBACK&lt;/span&gt;&lt;br/&gt;&lt;b style='font-size:13px;color:#F5F3FA'&gt;Invalid Operator Branch&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:11.5px;color:#C9D6E3'&gt;Print &amp;quot;Error: Invalid operation&amp;quot;&lt;br/&gt;result = None  (padded &amp;quot; + &amp;quot; fails)&lt;/span&gt;&lt;br/&gt;&lt;span style='font-size:10.5px;color:#FCD34D;font-family:Consolas,monospace'&gt;calc/calc.py:24-26&lt;/span&gt;" tooltip="calc/calc.py:24-26: Prints exact invalid-operation error and sets result = None.">
+          <mxCell parent="Nodes" vertex="1" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=10;spacingTop=4;spacingBottom=4;fillColor=#362212;strokeColor=#FB923C;strokeWidth=1.6;fontFamily=Segoe UI,Arial,sans-serif;fontSize=12;fontColor=#FFF7ED;absoluteArcSize=1;arcSize=16;">
+            <mxGeometry x="64" y="764" width="344" height="114" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="c_div0" label="&lt;span style='font-size:10px;font-weight:700;color:#E3B341;letter-spacing:0.4px'&gt;ZERO GUARD&lt;/span&gt;&lt;br/&gt;&lt;b style='font-size:13px;color:#F5F3FA'&gt;Division-by-Zero Branch&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:11.5px;color:#C9D6E3'&gt;Print &amp;quot;Error: Division by zero is not allowed&amp;quot;&lt;br/&gt;result = None&lt;/span&gt;&lt;br/&gt;&lt;span style='font-size:10.5px;color:#FCD34D;font-family:Consolas,monospace'&gt;calc/calc.py:21-23&lt;/span&gt;" tooltip="calc/calc.py:21-23: Prints division-by-zero error message and sets result = None.">
+          <mxCell parent="Nodes" vertex="1" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=10;spacingTop=4;spacingBottom=4;fillColor=#362212;strokeColor=#FB923C;strokeWidth=1.6;fontFamily=Segoe UI,Arial,sans-serif;fontSize=12;fontColor=#FFF7ED;absoluteArcSize=1;arcSize=16;">
+            <mxGeometry x="436" y="760" width="292" height="120" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="c_print" label="&lt;span style='font-size:10px;font-weight:700;color:#E3B341;letter-spacing:0.4px'&gt;SUCCESS&lt;/span&gt;&lt;br/&gt;&lt;b style='font-size:13px;color:#F5F3FA'&gt;Print Numeric Result&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:11.5px;color:#C9D6E3'&gt;print(&amp;quot;Result:&amp;quot;, result)&lt;br/&gt;Preserves numeric 0.0; exits&lt;/span&gt;&lt;br/&gt;&lt;span style='font-size:10.5px;color:#FCD34D;font-family:Consolas,monospace'&gt;calc/calc.py:29-30&lt;/span&gt;" tooltip="calc/calc.py:29-30: Uses 'is not None' so valid numeric 0.0 is printed before script exits.">
+          <mxCell parent="Nodes" vertex="1" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=10;spacingTop=4;spacingBottom=4;fillColor=#142C21;strokeColor=#4ADE80;strokeWidth=1.6;fontFamily=Segoe UI,Arial,sans-serif;fontSize=12;fontColor=#DCFCE7;absoluteArcSize=1;arcSize=16;">
+            <mxGeometry x="64" y="962" width="304" height="104" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="d_out" label="&lt;b style='font-size:13px;color:#F5F3FA'&gt;result is not None ?&lt;/b&gt;" tooltip="calc/calc.py:29: Final output gate preserving numeric 0.0 while suppressing 'Result:' after division-by-zero or invalid-operator errors.">
+          <mxCell parent="Nodes" vertex="1" style="shape=rhombus;perimeter=rhombusPerimeter;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=6;fillColor=#331E33;strokeColor=#E879F9;strokeWidth=1.6;fontFamily=Segoe UI,Arial,sans-serif;fontSize=12;fontColor=#FDF4FF;">
+            <mxGeometry x="452" y="958" width="260" height="112" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="c_suppress" label="&lt;span style='font-size:10px;font-weight:700;color:#E3B341;letter-spacing:0.4px'&gt;CLEAN ERROR EXIT&lt;/span&gt;&lt;br/&gt;&lt;b style='font-size:13px;color:#F5F3FA'&gt;Suppress Result &amp;amp; Exit&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:11.5px;color:#C9D6E3'&gt;Error already printed; no Result line&lt;br/&gt;Zero persistent state&lt;/span&gt;&lt;br/&gt;&lt;span style='font-size:10.5px;color:#FCD34D;font-family:Consolas,monospace'&gt;calc/calc.py:29&lt;/span&gt;" tooltip="calc/calc.py:29: Skips printing 'Result:' when result is None and terminates normally.">
+          <mxCell parent="Nodes" vertex="1" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=10;spacingTop=4;spacingBottom=4;fillColor=#1F1E26;strokeColor=#7E7A91;strokeWidth=1.6;fontFamily=Segoe UI,Arial,sans-serif;fontSize=12;fontColor=#ECEAF5;absoluteArcSize=1;arcSize=16;">
+            <mxGeometry x="784" y="962" width="264" height="104" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="ec_in_err" label="float() fails" tooltip="calc/calc.py:2,8: Unhandled ValueError on non-numeric operand.">
+          <mxCell parent="Connections" edge="1" source="c_in" target="c_valerr" style="edgeStyle=orthogonalEdgeStyle;rounded=1;jettySize=auto;orthogonalLoop=1;exitX=1.0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.0;entryY=0.5;entryDx=0;entryDy=0;startArrow=none;endArrow=block;endFill=1;endSize=8;dashed=1;dashPattern=6 4;strokeWidth=1.8;strokeColor=#FB7185;html=1;fontFamily=Segoe UI,Arial,sans-serif;fontSize=11;fontStyle=1;fontColor=#FB7185;labelBackgroundColor=#111016;">
+            <mxGeometry relative="1" as="geometry">
+              <mxPoint x="0" y="-14" as="offset" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object id="ec_in_add" label="parsed floats" tooltip="calc/calc.py:12: Begins chained if/elif operator dispatch.">
+          <mxCell parent="Connections" edge="1" source="c_in" target="d_add" style="edgeStyle=orthogonalEdgeStyle;rounded=1;jettySize=auto;orthogonalLoop=1;exitX=0.5;exitY=1.0;exitDx=0;exitDy=0;entryX=0.5;entryY=0.0;entryDx=0;entryDy=0;startArrow=none;endArrow=block;endFill=1;endSize=8;strokeWidth=1.8;strokeColor=#A78BFA;html=1;fontFamily=Segoe UI,Arial,sans-serif;fontSize=11;fontStyle=1;fontColor=#A78BFA;labelBackgroundColor=#111016;">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="ec_add_y" label="Yes" tooltip="calc/calc.py:12-13: '+' selects addition.">
+          <mxCell parent="Connections" edge="1" source="d_add" target="c_add" style="edgeStyle=orthogonalEdgeStyle;rounded=1;jettySize=auto;orthogonalLoop=1;exitX=1.0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.0;entryY=0.5;entryDx=0;entryDy=0;startArrow=none;endArrow=block;endFill=1;endSize=8;strokeWidth=1.8;strokeColor=#4ADE80;html=1;fontFamily=Segoe UI,Arial,sans-serif;fontSize=11;fontStyle=1;fontColor=#4ADE80;labelBackgroundColor=#111016;">
+            <mxGeometry relative="1" as="geometry">
+              <mxPoint x="0" y="-12" as="offset" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object id="ec_add_n" label="No" tooltip="calc/calc.py:14: Falls through to elif '-'.">
+          <mxCell parent="Connections" edge="1" source="d_add" target="d_sub" style="edgeStyle=orthogonalEdgeStyle;rounded=1;jettySize=auto;orthogonalLoop=1;exitX=0.5;exitY=1.0;exitDx=0;exitDy=0;entryX=0.5;entryY=0.0;entryDx=0;entryDy=0;startArrow=none;endArrow=block;endFill=1;endSize=8;strokeWidth=1.8;strokeColor=#9E96B8;html=1;fontFamily=Segoe UI,Arial,sans-serif;fontSize=11;fontStyle=1;fontColor=#9E96B8;labelBackgroundColor=#111016;">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="ec_sub_y" label="Yes" tooltip="calc/calc.py:14-15: '-' selects subtraction.">
+          <mxCell parent="Connections" edge="1" source="d_sub" target="c_sub" style="edgeStyle=orthogonalEdgeStyle;rounded=1;jettySize=auto;orthogonalLoop=1;exitX=1.0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.0;entryY=0.5;entryDx=0;entryDy=0;startArrow=none;endArrow=block;endFill=1;endSize=8;strokeWidth=1.8;strokeColor=#4ADE80;html=1;fontFamily=Segoe UI,Arial,sans-serif;fontSize=11;fontStyle=1;fontColor=#4ADE80;labelBackgroundColor=#111016;">
+            <mxGeometry relative="1" as="geometry">
+              <mxPoint x="0" y="-12" as="offset" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object id="ec_sub_n" label="No" tooltip="calc/calc.py:16: Falls through to elif '*'.">
+          <mxCell parent="Connections" edge="1" source="d_sub" target="d_mul" style="edgeStyle=orthogonalEdgeStyle;rounded=1;jettySize=auto;orthogonalLoop=1;exitX=0.5;exitY=1.0;exitDx=0;exitDy=0;entryX=0.5;entryY=0.0;entryDx=0;entryDy=0;startArrow=none;endArrow=block;endFill=1;endSize=8;strokeWidth=1.8;strokeColor=#9E96B8;html=1;fontFamily=Segoe UI,Arial,sans-serif;fontSize=11;fontStyle=1;fontColor=#9E96B8;labelBackgroundColor=#111016;">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="ec_mul_y" label="Yes" tooltip="calc/calc.py:16-17: '*' selects multiplication.">
+          <mxCell parent="Connections" edge="1" source="d_mul" target="c_mul" style="edgeStyle=orthogonalEdgeStyle;rounded=1;jettySize=auto;orthogonalLoop=1;exitX=1.0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.0;entryY=0.5;entryDx=0;entryDy=0;startArrow=none;endArrow=block;endFill=1;endSize=8;strokeWidth=1.8;strokeColor=#4ADE80;html=1;fontFamily=Segoe UI,Arial,sans-serif;fontSize=11;fontStyle=1;fontColor=#4ADE80;labelBackgroundColor=#111016;">
+            <mxGeometry relative="1" as="geometry">
+              <mxPoint x="0" y="-12" as="offset" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object id="ec_mul_n" label="No" tooltip="calc/calc.py:18: Falls through to elif '/'.">
+          <mxCell parent="Connections" edge="1" source="d_mul" target="d_div" style="edgeStyle=orthogonalEdgeStyle;rounded=1;jettySize=auto;orthogonalLoop=1;exitX=0.5;exitY=1.0;exitDx=0;exitDy=0;entryX=0.5;entryY=0.0;entryDx=0;entryDy=0;startArrow=none;endArrow=block;endFill=1;endSize=8;strokeWidth=1.8;strokeColor=#9E96B8;html=1;fontFamily=Segoe UI,Arial,sans-serif;fontSize=11;fontStyle=1;fontColor=#9E96B8;labelBackgroundColor=#111016;">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="ec_div_y" label="Yes" tooltip="calc/calc.py:18-19: '/' enters nested zero-divisor check.">
+          <mxCell parent="Connections" edge="1" source="d_div" target="d_zero" style="edgeStyle=orthogonalEdgeStyle;rounded=1;jettySize=auto;orthogonalLoop=1;exitX=1.0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.0;entryY=0.5;entryDx=0;entryDy=0;startArrow=none;endArrow=block;endFill=1;endSize=8;strokeWidth=1.8;strokeColor=#4ADE80;html=1;fontFamily=Segoe UI,Arial,sans-serif;fontSize=11;fontStyle=1;fontColor=#4ADE80;labelBackgroundColor=#111016;">
+            <mxGeometry relative="1" as="geometry">
+              <mxPoint x="0" y="-12" as="offset" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object id="ec_div_n" label="No (else)" tooltip="calc/calc.py:24-26: Unrecognized operator enters fallback else.">
+          <mxCell parent="Connections" edge="1" source="d_div" target="c_inv" style="edgeStyle=orthogonalEdgeStyle;rounded=1;jettySize=auto;orthogonalLoop=1;exitX=0.5;exitY=1.0;exitDx=0;exitDy=0;entryX=0.5;entryY=0.0;entryDx=0;entryDy=0;startArrow=none;endArrow=block;endFill=1;endSize=8;strokeWidth=1.8;strokeColor=#FB7185;html=1;fontFamily=Segoe UI,Arial,sans-serif;fontSize=11;fontStyle=1;fontColor=#FB7185;labelBackgroundColor=#111016;">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="ec_z_y" label="Yes" tooltip="calc/calc.py:19-20: Non-zero divisor proceeds to first / second.">
+          <mxCell parent="Connections" edge="1" source="d_zero" target="c_div" style="edgeStyle=orthogonalEdgeStyle;rounded=1;jettySize=auto;orthogonalLoop=1;exitX=1.0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.0;entryY=0.5;entryDx=0;entryDy=0;startArrow=none;endArrow=block;endFill=1;endSize=8;strokeWidth=1.8;strokeColor=#4ADE80;html=1;fontFamily=Segoe UI,Arial,sans-serif;fontSize=11;fontStyle=1;fontColor=#4ADE80;labelBackgroundColor=#111016;">
+            <mxGeometry relative="1" as="geometry">
+              <mxPoint x="0" y="-12" as="offset" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object id="ec_z_n" label="No (== 0)" tooltip="calc/calc.py:21-23: Zero divisor prints error and assigns result = None.">
+          <mxCell parent="Connections" edge="1" source="d_zero" target="c_div0" style="edgeStyle=orthogonalEdgeStyle;rounded=1;jettySize=auto;orthogonalLoop=1;exitX=0.5;exitY=1.0;exitDx=0;exitDy=0;entryX=0.5;entryY=0.0;entryDx=0;entryDy=0;startArrow=none;endArrow=block;endFill=1;endSize=8;strokeWidth=1.8;strokeColor=#FB7185;html=1;fontFamily=Segoe UI,Arial,sans-serif;fontSize=11;fontStyle=1;fontColor=#FB7185;labelBackgroundColor=#111016;">
+            <mxGeometry relative="1" as="geometry">
+              <mxPoint x="44" y="-2" as="offset" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object id="ec_add_out" label="" tooltip="calc/calc.py:13,29: Numeric sum flows to output gate.">
+          <mxCell parent="Connections" edge="1" source="c_add" target="d_out" style="edgeStyle=orthogonalEdgeStyle;rounded=1;jettySize=auto;orthogonalLoop=1;exitX=1.0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0.0;entryDx=0;entryDy=0;startArrow=none;endArrow=block;endFill=1;endSize=8;strokeWidth=1.8;strokeColor=#4ADE80;html=1;fontFamily=Segoe UI,Arial,sans-serif;fontSize=11;fontStyle=1;fontColor=#4ADE80;labelBackgroundColor=#111016;">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points">
+                <mxPoint x="1050" y="336" />
+                <mxPoint x="1050" y="932" />
+                <mxPoint x="582" y="932" />
+              </Array>
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object id="ec_sub_out" label="" tooltip="calc/calc.py:15,29: Numeric difference flows to output gate.">
+          <mxCell parent="Connections" edge="1" source="c_sub" target="d_out" style="edgeStyle=orthogonalEdgeStyle;rounded=1;jettySize=auto;orthogonalLoop=1;exitX=1.0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0.0;entryDx=0;entryDy=0;startArrow=none;endArrow=block;endFill=1;endSize=8;strokeWidth=1.8;strokeColor=#4ADE80;html=1;fontFamily=Segoe UI,Arial,sans-serif;fontSize=11;fontStyle=1;fontColor=#4ADE80;labelBackgroundColor=#111016;">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points">
+                <mxPoint x="1050" y="452" />
+                <mxPoint x="1050" y="932" />
+                <mxPoint x="582" y="932" />
+              </Array>
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object id="ec_mul_out" label="" tooltip="calc/calc.py:17,29: Numeric product flows to output gate.">
+          <mxCell parent="Connections" edge="1" source="c_mul" target="d_out" style="edgeStyle=orthogonalEdgeStyle;rounded=1;jettySize=auto;orthogonalLoop=1;exitX=1.0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0.0;entryDx=0;entryDy=0;startArrow=none;endArrow=block;endFill=1;endSize=8;strokeWidth=1.8;strokeColor=#4ADE80;html=1;fontFamily=Segoe UI,Arial,sans-serif;fontSize=11;fontStyle=1;fontColor=#4ADE80;labelBackgroundColor=#111016;">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points">
+                <mxPoint x="1050" y="568" />
+                <mxPoint x="1050" y="932" />
+                <mxPoint x="582" y="932" />
+              </Array>
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object id="ec_div_out" label="" tooltip="calc/calc.py:20,29: Numeric quotient flows to output gate.">
+          <mxCell parent="Connections" edge="1" source="c_div" target="d_out" style="edgeStyle=orthogonalEdgeStyle;rounded=1;jettySize=auto;orthogonalLoop=1;exitX=0.5;exitY=1.0;exitDx=0;exitDy=0;entryX=0.5;entryY=0.0;entryDx=0;entryDy=0;startArrow=none;endArrow=block;endFill=1;endSize=8;strokeWidth=1.8;strokeColor=#4ADE80;html=1;fontFamily=Segoe UI,Arial,sans-serif;fontSize=11;fontStyle=1;fontColor=#4ADE80;labelBackgroundColor=#111016;">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points">
+                <mxPoint x="890" y="932" />
+                <mxPoint x="582" y="932" />
+              </Array>
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object id="ec_d0_out" label="None" tooltip="calc/calc.py:23,29: result = None enters output gate.">
+          <mxCell parent="Connections" edge="1" source="c_div0" target="d_out" style="edgeStyle=orthogonalEdgeStyle;rounded=1;jettySize=auto;orthogonalLoop=1;exitX=0.5;exitY=1.0;exitDx=0;exitDy=0;entryX=0.5;entryY=0.0;entryDx=0;entryDy=0;startArrow=none;endArrow=block;endFill=1;endSize=8;strokeWidth=1.8;strokeColor=#FBBF24;html=1;fontFamily=Segoe UI,Arial,sans-serif;fontSize=11;fontStyle=1;fontColor=#FBBF24;labelBackgroundColor=#111016;">
+            <mxGeometry relative="1" as="geometry" x="-0.45">
+              <mxPoint x="24" y="0" as="offset" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object id="ec_inv_out" label="None" tooltip="calc/calc.py:26,29: result = None enters output gate.">
+          <mxCell parent="Connections" edge="1" source="c_inv" target="d_out" style="edgeStyle=orthogonalEdgeStyle;rounded=1;jettySize=auto;orthogonalLoop=1;exitX=0.5;exitY=1.0;exitDx=0;exitDy=0;entryX=0.5;entryY=0.0;entryDx=0;entryDy=0;startArrow=none;endArrow=block;endFill=1;endSize=8;strokeWidth=1.8;strokeColor=#FBBF24;html=1;fontFamily=Segoe UI,Arial,sans-serif;fontSize=11;fontStyle=1;fontColor=#FBBF24;labelBackgroundColor=#111016;">
+            <mxGeometry relative="1" as="geometry" x="0.0">
+              <Array as="points">
+                <mxPoint x="236" y="932" />
+                <mxPoint x="582" y="932" />
+              </Array>
+              <mxPoint x="0" y="-14" as="offset" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object id="ec_out_y" label="Yes" tooltip="calc/calc.py:29-30: Non-None result (including 0.0) is printed.">
+          <mxCell parent="Connections" edge="1" source="d_out" target="c_print" style="edgeStyle=orthogonalEdgeStyle;rounded=1;jettySize=auto;orthogonalLoop=1;exitX=0.0;exitY=0.5;exitDx=0;exitDy=0;entryX=1.0;entryY=0.5;entryDx=0;entryDy=0;startArrow=none;endArrow=block;endFill=1;endSize=8;strokeWidth=1.8;strokeColor=#4ADE80;html=1;fontFamily=Segoe UI,Arial,sans-serif;fontSize=11;fontStyle=1;fontColor=#4ADE80;labelBackgroundColor=#111016;">
+            <mxGeometry relative="1" as="geometry">
+              <mxPoint x="0" y="-14" as="offset" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object id="ec_out_n" label="No (None)" tooltip="calc/calc.py:29: None skips Result print line.">
+          <mxCell parent="Connections" edge="1" source="d_out" target="c_suppress" style="edgeStyle=orthogonalEdgeStyle;rounded=1;jettySize=auto;orthogonalLoop=1;exitX=1.0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.0;entryY=0.5;entryDx=0;entryDy=0;startArrow=none;endArrow=block;endFill=1;endSize=8;strokeWidth=1.8;strokeColor=#9E96B8;html=1;fontFamily=Segoe UI,Arial,sans-serif;fontSize=11;fontStyle=1;fontColor=#9E96B8;labelBackgroundColor=#111016;">
+            <mxGeometry relative="1" as="geometry">
+              <mxPoint x="0" y="-14" as="offset" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object id="v_in" label="&lt;span style='font-size:10px;font-weight:700;color:#E3B341;letter-spacing:0.4px'&gt;NO __main__ GUARD&lt;/span&gt;&lt;br/&gt;&lt;b style='font-size:13px;color:#F5F3FA'&gt;Read Raw Weight &amp;amp; Unit&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:11.5px;color:#C9D6E3'&gt;weight = input(&amp;quot;Weight: &amp;quot;)   [string, unparsed]&lt;br/&gt;unit = input(&amp;quot;(K)g or (L)bs: &amp;quot;)&lt;/span&gt;&lt;br/&gt;&lt;span style='font-size:10.5px;color:#FCD34D;font-family:Consolas,monospace'&gt;weight-conversion/Converter.py:1-2&lt;/span&gt;" tooltip="weight-conversion/Converter.py:1-2: Reads both inputs as raw strings before attempting float conversion.">
+          <mxCell parent="Nodes" vertex="1" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=10;spacingTop=4;spacingBottom=4;fillColor=#2B2114;strokeColor=#F59E0B;strokeWidth=1.6;fontFamily=Segoe UI,Arial,sans-serif;fontSize=12;fontColor=#FFFBEB;absoluteArcSize=1;arcSize=16;">
+            <mxGeometry x="1184" y="144" width="420" height="108" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="d_unit" label="&lt;b style='font-size:13px;color:#F5F3FA'&gt;unit.upper() == &amp;quot;K&amp;quot; ?&lt;/b&gt;" tooltip="weight-conversion/Converter.py:4: Exact 1-char check; branches True only for 'K' or 'k', every other string enters else.">
+          <mxCell parent="Nodes" vertex="1" style="shape=rhombus;perimeter=rhombusPerimeter;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=6;fillColor=#331E33;strokeColor=#E879F9;strokeWidth=1.6;fontFamily=Segoe UI,Arial,sans-serif;fontSize=12;fontColor=#FDF4FF;">
+            <mxGeometry x="1260" y="294" width="268" height="108" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="v_lbs" label="&lt;span style='font-size:10px;font-weight:700;color:#E3B341;letter-spacing:0.4px'&gt;K / k BRANCH&lt;/span&gt;&lt;br/&gt;&lt;b style='font-size:13px;color:#F5F3FA'&gt;Select Kg -&amp;gt; Lbs Path&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:11.5px;color:#C9D6E3'&gt;Branch chosen for &amp;#x27;K&amp;#x27; or &amp;#x27;k&amp;#x27;&lt;br/&gt;Calls float(weight) BEFORE * 2.2&lt;br/&gt;and BEFORE print()&lt;/span&gt;&lt;br/&gt;&lt;span style='font-size:10.5px;color:#FCD34D;font-family:Consolas,monospace'&gt;weight-conversion/Converter.py:4-5&lt;/span&gt;" tooltip="weight-conversion/Converter.py:4-5: Selects kilograms-to-pounds branch and evaluates float(weight) before multiplying by 2.2 or printing.">
+          <mxCell parent="Nodes" vertex="1" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=10;spacingTop=4;spacingBottom=4;fillColor=#142C21;strokeColor=#4ADE80;strokeWidth=1.6;fontFamily=Segoe UI,Arial,sans-serif;fontSize=12;fontColor=#DCFCE7;absoluteArcSize=1;arcSize=16;">
+            <mxGeometry x="1136" y="458" width="248" height="116" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="v_kg" label="&lt;span style='font-size:10px;font-weight:700;color:#E3B341;letter-spacing:0.4px'&gt;CATCH-ALL ELSE&lt;/span&gt;&lt;br/&gt;&lt;b style='font-size:13px;color:#F5F3FA'&gt;Select Lbs -&amp;gt; Kg Path&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:11.5px;color:#C9D6E3'&gt;Catch-all for L, l, &amp;quot;&amp;quot;, &amp;quot;kg&amp;quot;, &amp;quot;K &amp;quot;&lt;br/&gt;Calls float(weight) BEFORE / 2.2&lt;br/&gt;and BEFORE print()&lt;/span&gt;&lt;br/&gt;&lt;span style='font-size:10.5px;color:#FCD34D;font-family:Consolas,monospace'&gt;weight-conversion/Converter.py:7-8&lt;/span&gt;" tooltip="weight-conversion/Converter.py:7-8: Unvalidated else branch selects pounds-to-kilograms and evaluates float(weight) before dividing by 2.2 or printing.">
+          <mxCell parent="Nodes" vertex="1" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=10;spacingTop=4;spacingBottom=4;fillColor=#362212;strokeColor=#FB923C;strokeWidth=1.6;fontFamily=Segoe UI,Arial,sans-serif;fontSize=12;fontColor=#FFF7ED;absoluteArcSize=1;arcSize=16;">
+            <mxGeometry x="1408" y="458" width="248" height="116" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="d_float" label="&lt;b style='font-size:13px;color:#F5F3FA'&gt;float(weight) valid ?&lt;/b&gt;" tooltip="weight-conversion/Converter.py:5,8: float(weight) executes inside the chosen branch before * 2.2 or / 2.2 and before print() at lines 6 and 9.">
+          <mxCell parent="Nodes" vertex="1" style="shape=rhombus;perimeter=rhombusPerimeter;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=6;fillColor=#331E33;strokeColor=#E879F9;strokeWidth=1.6;fontFamily=Segoe UI,Arial,sans-serif;fontSize=12;fontColor=#FDF4FF;">
+            <mxGeometry x="1260" y="628" width="268" height="104" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="v_err" label="&lt;span style='font-size:10px;font-weight:700;color:#E3B341;letter-spacing:0.4px'&gt;CRASH PATH&lt;/span&gt;&lt;br/&gt;&lt;b style='font-size:13px;color:#F5F3FA'&gt;Unhandled ValueError&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:11.5px;color:#C9D6E3'&gt;Non-numeric weight crashes&lt;br/&gt;BEFORE arithmetic or print()&lt;br/&gt;No result output; no try/except&lt;/span&gt;&lt;br/&gt;&lt;span style='font-size:10.5px;color:#FCD34D;font-family:Consolas,monospace'&gt;weight-conversion/Converter.py:5,8&lt;/span&gt;" tooltip="weight-conversion/Converter.py:5,8: Invalid numeric text raises unhandled ValueError after unit selection; no result is printed.">
+          <mxCell parent="Nodes" vertex="1" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=10;spacingTop=4;spacingBottom=4;fillColor=#3B1820;strokeColor=#FB7185;strokeWidth=1.6;fontFamily=Segoe UI,Arial,sans-serif;fontSize=12;fontColor=#FFF1F2;absoluteArcSize=1;arcSize=16;">
+            <mxGeometry x="1136" y="774" width="248" height="116" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="v_exit" label="&lt;span style='font-size:10px;font-weight:700;color:#E3B341;letter-spacing:0.4px'&gt;COMPUTE &amp;amp; EXIT&lt;/span&gt;&lt;br/&gt;&lt;b style='font-size:13px;color:#F5F3FA'&gt;Compute, Print Once &amp;amp; Exit&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:11.5px;color:#C9D6E3'&gt;K/k: * 2.2 -&amp;gt; print &amp;quot;Weight in Lbs:&amp;quot;&lt;br/&gt;else: / 2.2 -&amp;gt; print &amp;quot;Weight in Kg:&amp;quot;&lt;br/&gt;Prints once (2.2 approx); exits&lt;/span&gt;&lt;br/&gt;&lt;span style='font-size:10.5px;color:#FCD34D;font-family:Consolas,monospace'&gt;weight-conversion/Converter.py:5-6,8-9&lt;/span&gt;" tooltip="weight-conversion/Converter.py:5-6,8-9: Valid float is multiplied or divided by 2.2, printed once for the chosen branch, and script exits immediately.">
+          <mxCell parent="Nodes" vertex="1" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=10;spacingTop=4;spacingBottom=4;fillColor=#142C21;strokeColor=#4ADE80;strokeWidth=1.6;fontFamily=Segoe UI,Arial,sans-serif;fontSize=12;fontColor=#DCFCE7;absoluteArcSize=1;arcSize=16;">
+            <mxGeometry x="1400" y="774" width="272" height="128" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="v_trap" label="&lt;span style='font-size:10px;font-weight:700;color:#E3B341;letter-spacing:0.4px'&gt;KNOWN FRAGILITY&lt;/span&gt;&lt;br/&gt;&lt;b style='font-size:13px;color:#F5F3FA'&gt;Silent Unknown-Unit Fallback Trap&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:11.5px;color:#C9D6E3'&gt;Inputs such as &amp;quot;kg&amp;quot;, &amp;quot; K &amp;quot;, &amp;quot;lbs&amp;quot;, &amp;quot;oz&amp;quot;, or &amp;quot;&amp;quot; fail unit.upper() == &amp;quot;K&amp;quot;&lt;br/&gt;and silently enter else:, dividing by 2.2 and printing &amp;quot;Weight in Kg:&amp;quot;.&lt;br/&gt;No validation warning or error is emitted.&lt;/span&gt;&lt;br/&gt;&lt;span style='font-size:10.5px;color:#FCD34D;font-family:Consolas,monospace'&gt;weight-conversion/Converter.py:4,7-9&lt;/span&gt;" tooltip="weight-conversion/Converter.py:4,7-9: Any input besides literal K/k silently converts as pounds to kilograms.">
+          <mxCell parent="Nodes" vertex="1" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=10;spacingTop=4;spacingBottom=4;fillColor=#3B1820;strokeColor=#FB7185;strokeWidth=1.6;fontFamily=Segoe UI,Arial,sans-serif;fontSize=12;fontColor=#FFF1F2;absoluteArcSize=1;arcSize=16;">
+            <mxGeometry x="1136" y="934" width="520" height="124" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="ev_in_du" label="raw unit" tooltip="weight-conversion/Converter.py:2,4: Checks uppercase unit string.">
+          <mxCell parent="Connections" edge="1" source="v_in" target="d_unit" style="edgeStyle=orthogonalEdgeStyle;rounded=1;jettySize=auto;orthogonalLoop=1;exitX=0.5;exitY=1.0;exitDx=0;exitDy=0;entryX=0.5;entryY=0.0;entryDx=0;entryDy=0;startArrow=none;endArrow=block;endFill=1;endSize=8;strokeWidth=1.8;strokeColor=#A78BFA;html=1;fontFamily=Segoe UI,Arial,sans-serif;fontSize=11;fontStyle=1;fontColor=#A78BFA;labelBackgroundColor=#111016;">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="ev_du_lbs" label="Yes (&quot;K&quot;/&quot;k&quot;)" tooltip="weight-conversion/Converter.py:4-5: K or k selects kilograms-to-pounds branch.">
+          <mxCell parent="Connections" edge="1" source="d_unit" target="v_lbs" style="edgeStyle=orthogonalEdgeStyle;rounded=1;jettySize=auto;orthogonalLoop=1;exitX=0.0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0.0;entryDx=0;entryDy=0;startArrow=none;endArrow=block;endFill=1;endSize=8;strokeWidth=1.8;strokeColor=#4ADE80;html=1;fontFamily=Segoe UI,Arial,sans-serif;fontSize=11;fontStyle=1;fontColor=#4ADE80;labelBackgroundColor=#111016;">
+            <mxGeometry relative="1" as="geometry" x="-0.62">
+              <Array as="points">
+                <mxPoint x="1186" y="348" />
+                <mxPoint x="1186" y="424" />
+                <mxPoint x="1260" y="424" />
+              </Array>
+              <mxPoint x="-4" y="-14" as="offset" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object id="ev_du_kg" label="No (any other)" tooltip="weight-conversion/Converter.py:7-8: All non-K inputs enter catch-all else branch.">
+          <mxCell parent="Connections" edge="1" source="d_unit" target="v_kg" style="edgeStyle=orthogonalEdgeStyle;rounded=1;jettySize=auto;orthogonalLoop=1;exitX=1.0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0.0;entryDx=0;entryDy=0;startArrow=none;endArrow=block;endFill=1;endSize=8;strokeWidth=1.8;strokeColor=#FBBF24;html=1;fontFamily=Segoe UI,Arial,sans-serif;fontSize=11;fontStyle=1;fontColor=#FBBF24;labelBackgroundColor=#111016;">
+            <mxGeometry relative="1" as="geometry" x="-0.62">
+              <Array as="points">
+                <mxPoint x="1602" y="348" />
+                <mxPoint x="1602" y="424" />
+                <mxPoint x="1532" y="424" />
+              </Array>
+              <mxPoint x="6" y="-14" as="offset" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object id="ev_lbs_df" label="float(weight)" tooltip="weight-conversion/Converter.py:5: Calls float(weight) inside K branch before multiplying.">
+          <mxCell parent="Connections" edge="1" source="v_lbs" target="d_float" style="edgeStyle=orthogonalEdgeStyle;rounded=1;jettySize=auto;orthogonalLoop=1;exitX=0.5;exitY=1.0;exitDx=0;exitDy=0;entryX=0.5;entryY=0.0;entryDx=0;entryDy=0;startArrow=none;endArrow=block;endFill=1;endSize=8;strokeWidth=1.8;strokeColor=#A78BFA;html=1;fontFamily=Segoe UI,Arial,sans-serif;fontSize=11;fontStyle=1;fontColor=#A78BFA;labelBackgroundColor=#111016;">
+            <mxGeometry relative="1" as="geometry" x="-0.05">
+              <Array as="points">
+                <mxPoint x="1260" y="602" />
+                <mxPoint x="1394" y="602" />
+              </Array>
+              <mxPoint x="0" y="-12" as="offset" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object id="ev_kg_df" label="float(weight)" tooltip="weight-conversion/Converter.py:8: Calls float(weight) inside else branch before dividing.">
+          <mxCell parent="Connections" edge="1" source="v_kg" target="d_float" style="edgeStyle=orthogonalEdgeStyle;rounded=1;jettySize=auto;orthogonalLoop=1;exitX=0.5;exitY=1.0;exitDx=0;exitDy=0;entryX=0.5;entryY=0.0;entryDx=0;entryDy=0;startArrow=none;endArrow=block;endFill=1;endSize=8;strokeWidth=1.8;strokeColor=#FBBF24;html=1;fontFamily=Segoe UI,Arial,sans-serif;fontSize=11;fontStyle=1;fontColor=#FBBF24;labelBackgroundColor=#111016;">
+            <mxGeometry relative="1" as="geometry" x="-0.05">
+              <Array as="points">
+                <mxPoint x="1532" y="602" />
+                <mxPoint x="1394" y="602" />
+              </Array>
+              <mxPoint x="0" y="-12" as="offset" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object id="ev_df_err" label="No (ValueError)" tooltip="weight-conversion/Converter.py:5,8: Non-numeric weight raises unhandled ValueError before arithmetic or print.">
+          <mxCell parent="Connections" edge="1" source="d_float" target="v_err" style="edgeStyle=orthogonalEdgeStyle;rounded=1;jettySize=auto;orthogonalLoop=1;exitX=0.0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0.0;entryDx=0;entryDy=0;startArrow=none;endArrow=block;endFill=1;endSize=8;dashed=1;dashPattern=6 4;strokeWidth=1.8;strokeColor=#FB7185;html=1;fontFamily=Segoe UI,Arial,sans-serif;fontSize=11;fontStyle=1;fontColor=#FB7185;labelBackgroundColor=#111016;">
+            <mxGeometry relative="1" as="geometry" x="-0.62">
+              <Array as="points">
+                <mxPoint x="1186" y="680" />
+                <mxPoint x="1186" y="746" />
+                <mxPoint x="1260" y="746" />
+              </Array>
+              <mxPoint x="-8" y="-14" as="offset" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object id="ev_df_ok" label="Yes (valid)" tooltip="weight-conversion/Converter.py:5-6,8-9: Valid float is multiplied/divided by 2.2, printed once, and script exits.">
+          <mxCell parent="Connections" edge="1" source="d_float" target="v_exit" style="edgeStyle=orthogonalEdgeStyle;rounded=1;jettySize=auto;orthogonalLoop=1;exitX=1.0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0.0;entryDx=0;entryDy=0;startArrow=none;endArrow=block;endFill=1;endSize=8;strokeWidth=1.8;strokeColor=#4ADE80;html=1;fontFamily=Segoe UI,Arial,sans-serif;fontSize=11;fontStyle=1;fontColor=#4ADE80;labelBackgroundColor=#111016;">
+            <mxGeometry relative="1" as="geometry" x="-0.62">
+              <Array as="points">
+                <mxPoint x="1602" y="680" />
+                <mxPoint x="1602" y="746" />
+                <mxPoint x="1536" y="746" />
+              </Array>
+              <mxPoint x="6" y="-14" as="offset" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object id="ev_kg_trap" label="silent&lt;br/&gt;else" tooltip="weight-conversion/Converter.py:4,7-9: Unknown unit silently treated as pounds.">
+          <mxCell parent="Connections" edge="1" source="v_kg" target="v_trap" style="edgeStyle=orthogonalEdgeStyle;rounded=1;jettySize=auto;orthogonalLoop=1;exitX=1.0;exitY=0.5;exitDx=0;exitDy=0;entryX=1.0;entryY=0.5;entryDx=0;entryDy=0;startArrow=none;endArrow=block;endFill=1;endSize=8;dashed=1;dashPattern=6 4;strokeWidth=1.8;strokeColor=#FB7185;html=1;fontFamily=Segoe UI,Arial,sans-serif;fontSize=11;fontStyle=1;fontColor=#FB7185;labelBackgroundColor=#111016;">
+            <mxGeometry relative="1" as="geometry" x="0.0">
+              <Array as="points">
+                <mxPoint x="1694" y="516" />
+                <mxPoint x="1694" y="996" />
+              </Array>
+              <mxPoint x="0" y="0" as="offset" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="deps_failure" name="Dependencies &amp; Failure Map">
+    <mxGraphModel pageWidth="1780" pageHeight="1086" grid="0" page="1" background="#111016" adaptiveColors="none" dx="0" dy="0" gridSize="8" guides="1" tooltips="1" connect="1" arrows="1">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="Boundaries" value="Boundaries" parent="0" />
+        <mxCell id="Connections" value="Connections" parent="0" />
+        <mxCell id="Nodes" value="Nodes" parent="0" />
+        <mxCell id="Navigation" value="Navigation" parent="0" />
+        <object id="title" label="Python Projects (19664b0d55c1)   /   Dependencies, Runtime State &amp; Failure Map" tooltip="Complete dependency graph, stdlib usage, unused imports, state ownership, and failure/recovery matrix across all 4 scripts.">
+          <mxCell parent="Navigation" vertex="1" style="rounded=0;align=left;whiteSpace=wrap;html=0;verticalAlign=middle;spacing=2;fillColor=none;strokeColor=none;fontFamily=Segoe UI,Arial,sans-serif;fontStyle=1;fontSize=22;fontColor=#F5F3FA;">
+            <mxGeometry x="36" y="18" width="1520" height="40" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="caption" label="Layered dependency DAG (zero internal imports, zero external packages) linked to runtime state ownership and manual recovery procedures" tooltip="Complete dependency graph, stdlib usage, unused imports, state ownership, and failure/recovery matrix across all 4 scripts.">
+          <mxCell parent="Navigation" vertex="1" style="rounded=0;align=left;whiteSpace=wrap;html=0;verticalAlign=middle;spacing=2;fillColor=none;strokeColor=none;fontFamily=Segoe UI,Arial,sans-serif;fontStyle=0;fontSize=12.5;fontColor=#ADA6BF;">
+            <mxGeometry x="36" y="58" width="1520" height="30" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="back_overview" label="&lt;b style='font-size:12px;color:#C4B5FD'&gt;&amp;larr; Overview&lt;/b&gt;" tooltip="Return to overview page" link="data:page/id,overview">
+          <mxCell parent="Navigation" vertex="1" style="rounded=1;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;spacing=6;fillColor=#231D36;strokeColor=#A78BFA;strokeWidth=1.6;fontFamily=Segoe UI,Arial,sans-serif;fontSize=12;fontColor=#C4B5FD;absoluteArcSize=1;arcSize=16;">
+            <mxGeometry x="1576" y="22" width="168" height="36" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="b_t1" label="&lt;b style='font-size:12px;color:#9E96B8'&gt;Tier 1: Entry Modules (0 Inter-File Imports, 0 Cycles, 0 Automated Tests)&lt;/b&gt;" tooltip="All 4 Python scripts are completely independent; none imports another script or shared helper.">
+          <mxCell parent="Boundaries" vertex="1" style="rounded=1;dashed=1;dashPattern=8 5;whiteSpace=wrap;html=1;container=1;collapsible=0;align=left;verticalAlign=top;spacingLeft=12;spacingRight=12;spacingTop=8;fillColor=#171520;strokeColor=#322E44;strokeWidth=1.5;fontFamily=Segoe UI,Arial,sans-serif;fontSize=12;fontColor=#9E96B8;absoluteArcSize=1;arcSize=16;">
+            <mxGeometry x="114" y="104" width="1630" height="156" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="b_t2" label="&lt;b style='font-size:12px;color:#9E96B8'&gt;Tier 2: Python 3.6+ Runtime &amp;amp; Stdlib&lt;/b&gt;" tooltip="Runtime requirements: Python 3.6+ built-ins, random.choices, and os filesystem calls; shutil and pathlib.Path are unused; 0 third-party packages.">
+          <mxCell parent="Boundaries" vertex="1" style="rounded=1;dashed=1;dashPattern=8 5;whiteSpace=wrap;html=1;container=1;collapsible=0;align=left;verticalAlign=top;spacingLeft=12;spacingRight=12;spacingTop=8;fillColor=#171520;strokeColor=#322E44;strokeWidth=1.5;fontFamily=Segoe UI,Arial,sans-serif;fontSize=12;fontColor=#9E96B8;absoluteArcSize=1;arcSize=16;">
+            <mxGeometry x="114" y="372" width="1630" height="180" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="b_t3" label="&lt;b style='font-size:12px;color:#9E96B8'&gt;Tier 3: Failures &amp;amp; Recovery&lt;/b&gt;" tooltip="Complete failure catalog per script with exact line numbers, data loss scope, and manual recovery steps.">
+          <mxCell parent="Boundaries" vertex="1" style="rounded=1;dashed=1;dashPattern=8 5;whiteSpace=wrap;html=1;container=1;collapsible=0;align=left;verticalAlign=top;spacingLeft=12;spacingRight=12;spacingTop=8;fillColor=#171520;strokeColor=#322E44;strokeWidth=1.5;fontFamily=Segoe UI,Arial,sans-serif;fontSize=12;fontColor=#9E96B8;absoluteArcSize=1;arcSize=24;">
+            <mxGeometry x="114" y="648" width="1630" height="404" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="m_slot" label="&lt;span style='font-size:10px;font-weight:700;color:#E3B341;letter-spacing:0.4px'&gt;MODULE 1&lt;/span&gt;&lt;br/&gt;&lt;b style='font-size:13px;color:#F5F3FA'&gt;slot-machine/slotmachine.py&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:11.5px;color:#C9D6E3'&gt;134 lines | Unconditional main() at :134&lt;br/&gt;Constants (:3-22); locals in main/spin/helpers&lt;/span&gt;&lt;br/&gt;&lt;span style='font-size:10.5px;color:#FCD34D;font-family:Consolas,monospace'&gt;slot-machine/slotmachine.py:1-134&lt;/span&gt;" tooltip="slot-machine/slotmachine.py:1-134: Interactive session holding module constants (:3-22), balance in main() (:125), columns in getslotspin() (:31), winninglines in checkwinnings() (:91), and spin() references (:117-119); zero disk persistence.">
+          <mxCell parent="Nodes" vertex="1" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=10;spacingTop=4;spacingBottom=4;fillColor=#172536;strokeColor=#60A5FA;strokeWidth=1.6;fontFamily=Segoe UI,Arial,sans-serif;fontSize=12;fontColor=#EFF6FF;absoluteArcSize=1;arcSize=16;">
+            <mxGeometry x="140" y="142" width="372" height="102" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="m_calc" label="&lt;span style='font-size:10px;font-weight:700;color:#E3B341;letter-spacing:0.4px'&gt;MODULE 2&lt;/span&gt;&lt;br/&gt;&lt;b style='font-size:13px;color:#F5F3FA'&gt;calc/calc.py&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:11.5px;color:#C9D6E3'&gt;30 lines | Top-level (no __main__ guard)&lt;br/&gt;Module globals: first, operation, second, result&lt;/span&gt;&lt;br/&gt;&lt;span style='font-size:10.5px;color:#FCD34D;font-family:Consolas,monospace'&gt;calc/calc.py:1-30&lt;/span&gt;" tooltip="calc/calc.py:1-30: Stateless single-run arithmetic script binding 4 module globals that remain on the module object if imported and input succeeds.">
+          <mxCell parent="Nodes" vertex="1" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=10;spacingTop=4;spacingBottom=4;fillColor=#2B2114;strokeColor=#F59E0B;strokeWidth=1.6;fontFamily=Segoe UI,Arial,sans-serif;fontSize=12;fontColor=#FFFBEB;absoluteArcSize=1;arcSize=16;">
+            <mxGeometry x="540" y="142" width="372" height="102" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="m_conv" label="&lt;span style='font-size:10px;font-weight:700;color:#E3B341;letter-spacing:0.4px'&gt;MODULE 3&lt;/span&gt;&lt;br/&gt;&lt;b style='font-size:13px;color:#F5F3FA'&gt;weight-conversion/Converter.py&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:11.5px;color:#C9D6E3'&gt;9 lines | Top-level (no __main__ guard)&lt;br/&gt;Module globals: weight, unit, result&lt;/span&gt;&lt;br/&gt;&lt;span style='font-size:10.5px;color:#FCD34D;font-family:Consolas,monospace'&gt;weight-conversion/Converter.py:1-9&lt;/span&gt;" tooltip="weight-conversion/Converter.py:1-9: Stateless single-run converter binding 3 module globals that remain on the module object if imported and input succeeds.">
+          <mxCell parent="Nodes" vertex="1" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=10;spacingTop=4;spacingBottom=4;fillColor=#2B2114;strokeColor=#F59E0B;strokeWidth=1.6;fontFamily=Segoe UI,Arial,sans-serif;fontSize=12;fontColor=#FFFBEB;absoluteArcSize=1;arcSize=16;">
+            <mxGeometry x="940" y="142" width="372" height="102" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="m_clean" label="&lt;span style='font-size:10px;font-weight:700;color:#E3B341;letter-spacing:0.4px'&gt;MODULE 4&lt;/span&gt;&lt;br/&gt;&lt;b style='font-size:13px;color:#F5F3FA'&gt;folder-cleanup/cleanup.py&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:11.5px;color:#C9D6E3'&gt;60 lines | Guarded __main__ at :59-60&lt;br/&gt;State: approved_exts, files_to_remove, total_size&lt;/span&gt;&lt;br/&gt;&lt;span style='font-size:10.5px;color:#FCD34D;font-family:Consolas,monospace'&gt;folder-cleanup/cleanup.py:1-60&lt;/span&gt;" tooltip="folder-cleanup/cleanup.py:1-60: Only __main__-guarded script and only script touching persistent disk storage.">
+          <mxCell parent="Nodes" vertex="1" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=10;spacingTop=4;spacingBottom=4;fillColor=#3B1820;strokeColor=#FB7185;strokeWidth=1.6;fontFamily=Segoe UI,Arial,sans-serif;fontSize=12;fontColor=#FFF1F2;absoluteArcSize=1;arcSize=16;">
+            <mxGeometry x="1340" y="142" width="378" height="102" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="d_rand" label="&lt;span style='font-size:10px;font-weight:700;color:#E3B341;letter-spacing:0.4px'&gt;STDLIB&lt;/span&gt;&lt;br/&gt;&lt;b style='font-size:13px;color:#F5F3FA'&gt;stdlib: random&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:11.5px;color:#C9D6E3'&gt;random.choices(allsymbols, weights, k=rows)&lt;br/&gt;Added in Python 3.6; weighted with replacement&lt;br/&gt;Exclusive dependency of slotmachine.py&lt;/span&gt;&lt;br/&gt;&lt;span style='font-size:10.5px;color:#FCD34D;font-family:Consolas,monospace'&gt;slot-machine/slotmachine.py:1,33&lt;/span&gt;" tooltip="slot-machine/slotmachine.py:1,33: Imports random and calls random.choices for weighted symbol sampling (reached only after spin() affordability passes).">
+          <mxCell parent="Nodes" vertex="1" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=10;spacingTop=4;spacingBottom=4;fillColor=#172536;strokeColor=#60A5FA;strokeWidth=1.6;fontFamily=Segoe UI,Arial,sans-serif;fontSize=12;fontColor=#EFF6FF;absoluteArcSize=1;arcSize=16;">
+            <mxGeometry x="140" y="412" width="372" height="124" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="d_built" label="&lt;span style='font-size:10px;font-weight:700;color:#E3B341;letter-spacing:0.4px'&gt;CORE RUNTIME&lt;/span&gt;&lt;br/&gt;&lt;b style='font-size:13px;color:#F5F3FA'&gt;Python 3.6+ Built-ins&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:11.5px;color:#C9D6E3'&gt;input, print, float, int, f-strings&lt;br/&gt;str.upper, str.isdigit, str.lower, str.endswith&lt;br/&gt;Used by all 4 scripts; 0 third-party packages&lt;/span&gt;&lt;br/&gt;&lt;span style='font-size:10.5px;color:#FCD34D;font-family:Consolas,monospace'&gt;calc/calc.py:2  |  slotmachine.py:50,83,111&lt;/span&gt;" tooltip="calc/calc.py:2, weight-conversion/Converter.py:4, slot-machine/slotmachine.py:50,83,111, folder-cleanup/cleanup.py:19,37,49,53: Standard Python 3.6+ built-ins used by all 4 scripts.">
+          <mxCell parent="Nodes" vertex="1" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=10;spacingTop=4;spacingBottom=4;fillColor=#1F1E26;strokeColor=#7E7A91;strokeWidth=1.6;fontFamily=Segoe UI,Arial,sans-serif;fontSize=12;fontColor=#ECEAF5;absoluteArcSize=1;arcSize=16;">
+            <mxGeometry x="540" y="412" width="372" height="124" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="d_os" label="&lt;span style='font-size:10px;font-weight:700;color:#E3B341;letter-spacing:0.4px'&gt;STDLIB (DESTRUCTIVE)&lt;/span&gt;&lt;br/&gt;&lt;b style='font-size:13px;color:#F5F3FA'&gt;stdlib: os (Filesystem)&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:11.5px;color:#C9D6E3'&gt;os.path.isdir, os.walk, os.path.join&lt;br/&gt;os.path.getsize, os.remove&lt;br/&gt;Only persistent disk I/O in repository&lt;/span&gt;&lt;br/&gt;&lt;span style='font-size:10.5px;color:#FCD34D;font-family:Consolas,monospace'&gt;folder-cleanup/cleanup.py:1,17-28,36&lt;/span&gt;" tooltip="folder-cleanup/cleanup.py:1,17-28,36: Performs directory check, recursive walk, file-size sums, and permanent os.remove unlinking.">
+          <mxCell parent="Nodes" vertex="1" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=10;spacingTop=4;spacingBottom=4;fillColor=#162922;strokeColor=#34D399;strokeWidth=1.6;fontFamily=Segoe UI,Arial,sans-serif;fontSize=12;fontColor=#ECFDF5;absoluteArcSize=1;arcSize=16;">
+            <mxGeometry x="940" y="412" width="372" height="124" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="d_dead" label="&lt;span style='font-size:10px;font-weight:700;color:#E3B341;letter-spacing:0.4px'&gt;UNUSED IMPORTS&lt;/span&gt;&lt;br/&gt;&lt;b style='font-size:13px;color:#F5F3FA'&gt;stdlib: shutil &amp;amp; pathlib.Path&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:11.5px;color:#C9D6E3'&gt;Imported at cleanup.py:2-3 but NEVER called&lt;br/&gt;Dead helper get_size(path) at cleanup.py:5-11&lt;br/&gt;No runtime execution path; maintenance hazard only&lt;/span&gt;&lt;br/&gt;&lt;span style='font-size:10.5px;color:#FCD34D;font-family:Consolas,monospace'&gt;folder-cleanup/cleanup.py:2-11&lt;/span&gt;" tooltip="folder-cleanup/cleanup.py:2-11: Unused imports shutil and Path alongside unused get_size() function; never invoked at runtime.">
+          <mxCell parent="Nodes" vertex="1" style="rounded=1;dashed=1;dashPattern=6 4;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=10;spacingTop=4;spacingBottom=4;fillColor=#362212;strokeColor=#FB923C;strokeWidth=1.6;fontFamily=Segoe UI,Arial,sans-serif;fontSize=12;fontColor=#FFF7ED;absoluteArcSize=1;arcSize=16;">
+            <mxGeometry x="1340" y="412" width="378" height="124" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="f_slot" label="&lt;span style='font-size:10px;font-weight:700;color:#E3B341;letter-spacing:0.4px'&gt;RETRY TRAP &amp;amp; CRASH FAULTS&lt;/span&gt;&lt;br/&gt;&lt;b style='font-size:13px;color:#F5F3FA'&gt;slotmachine.py Faults &amp;amp; Recovery&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:11.5px;color:#C9D6E3'&gt;- NO-EXIT RETRY: once spin() starts with balance &amp;lt;&lt;br/&gt;  lines (incl. $0), getbet() rejects &amp;#x27;q&amp;#x27; (:78-85);&lt;br/&gt;  trapped loop (:105-113) exits on Ctrl+C/EOF/int()&lt;br/&gt;- Outer prompt (:129): &amp;#x27;q&amp;#x27; quits BEFORE spin (incl. $0);&lt;br/&gt;  non-lowercase &amp;#x27;Q&amp;#x27; or &amp;#x27;q &amp;#x27; enters next spin&lt;br/&gt;- Digits int() cannot convert (e.g. &amp;#x27;²&amp;#x27;): isdigit()&lt;br/&gt;  passes then int() raises ValueError (:50,64,78)&lt;br/&gt;  (Arabic &amp;#x27;١&amp;#x27;/&amp;#x27;٢&amp;#x27; and full-width &amp;#x27;１&amp;#x27; parse to int)&lt;br/&gt;- Unmatched &amp;#x27;)&amp;#x27; typo in getlines prompt/error (:63,69)&lt;br/&gt;- Import side effect: unconditional main() (:134)&lt;br/&gt;&lt;br/&gt;Recovery: interrupt/restart (in-memory balance lost).&lt;/span&gt;&lt;br/&gt;&lt;span style='font-size:10.5px;color:#FCD34D;font-family:Consolas,monospace'&gt;slot-machine/slotmachine.py:50,63-79,104-134&lt;/span&gt;" tooltip="slot-machine/slotmachine.py:50,63-79,104-134: Complete fault modes, no-affordable-exit retry trigger, narrowed Unicode int() error, and manual recovery for Terminal Slots.">
+          <mxCell parent="Nodes" vertex="1" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=10;spacingTop=4;spacingBottom=4;fillColor=#3B1820;strokeColor=#FB7185;strokeWidth=1.6;fontFamily=Segoe UI,Arial,sans-serif;fontSize=12;fontColor=#FFF1F2;absoluteArcSize=1;arcSize=16;">
+            <mxGeometry x="140" y="692" width="372" height="340" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="f_calc" label="&lt;span style='font-size:10px;font-weight:700;color:#E3B341;letter-spacing:0.4px'&gt;PURE CONSOLE FAULTS&lt;/span&gt;&lt;br/&gt;&lt;b style='font-size:13px;color:#F5F3FA'&gt;calc/calc.py Faults &amp;amp; Recovery&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:11.5px;color:#C9D6E3'&gt;- Non-numeric first/second -&amp;gt; unhandled ValueError&lt;br/&gt;  (second parsed even if operator at :5 is invalid)&lt;br/&gt;- Division &amp;#x27;/&amp;#x27; only: second == 0 / -0.0 -&amp;gt; handled&lt;br/&gt;  error (:18-23); +, -, * accept 0 as second operand&lt;br/&gt;- Unknown or padded op (&amp;#x27; + &amp;#x27;) -&amp;gt; error string (:25)&lt;br/&gt;- Import side effect: blocks on stdin (:2)&lt;br/&gt;- EOF / Ctrl+C -&amp;gt; unhandled exception&lt;br/&gt;&lt;br/&gt;Recovery: re-run script; zero state lost.&lt;br/&gt;Automated tests: none.&lt;/span&gt;&lt;br/&gt;&lt;span style='font-size:10.5px;color:#FCD34D;font-family:Consolas,monospace'&gt;calc/calc.py:2,5,8,18-26,29-30&lt;/span&gt;" tooltip="calc/calc.py:2,5,8,18-26,29-30: Complete fault modes and recovery for Calculator; zero-divisor check applies only to division.">
+          <mxCell parent="Nodes" vertex="1" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=10;spacingTop=4;spacingBottom=4;fillColor=#1A1824;strokeColor=#3A364D;strokeWidth=1.6;fontFamily=Segoe UI,Arial,sans-serif;fontSize=12;fontColor=#D6D1E6;absoluteArcSize=1;arcSize=16;">
+            <mxGeometry x="540" y="692" width="372" height="340" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="f_conv" label="&lt;span style='font-size:10px;font-weight:700;color:#E3B341;letter-spacing:0.4px'&gt;SILENT DATA ERROR&lt;/span&gt;&lt;br/&gt;&lt;b style='font-size:13px;color:#F5F3FA'&gt;Converter.py Faults &amp;amp; Recovery&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:11.5px;color:#C9D6E3'&gt;- Unknown unit (&amp;#x27;kg&amp;#x27;, &amp;#x27;K &amp;#x27;, &amp;#x27;lbs&amp;#x27;, &amp;#x27;&amp;#x27;) -&amp;gt; SILENT&lt;br/&gt;  else fallback divides by 2.2, prints Kg (:7-9)&lt;br/&gt;- Non-numeric weight -&amp;gt; unhandled ValueError&lt;br/&gt;  (raised after unit prompt, before math/print)&lt;br/&gt;- Uses 2.2 approx instead of 2.20462&lt;br/&gt;- Import side effect: blocks on stdin (:1)&lt;br/&gt;- EOF / Ctrl+C -&amp;gt; unhandled exception&lt;br/&gt;&lt;br/&gt;Recovery: re-run with exact K/k or L.&lt;br/&gt;Automated tests: none.&lt;/span&gt;&lt;br/&gt;&lt;span style='font-size:10.5px;color:#FCD34D;font-family:Consolas,monospace'&gt;weight-conversion/Converter.py:1-9&lt;/span&gt;" tooltip="weight-conversion/Converter.py:1-9: Complete fault modes and recovery for Weight Converter.">
+          <mxCell parent="Nodes" vertex="1" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=10;spacingTop=4;spacingBottom=4;fillColor=#362212;strokeColor=#FB923C;strokeWidth=1.6;fontFamily=Segoe UI,Arial,sans-serif;fontSize=12;fontColor=#FFF7ED;absoluteArcSize=1;arcSize=16;">
+            <mxGeometry x="940" y="692" width="372" height="340" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="f_clean" label="&lt;span style='font-size:10px;font-weight:700;color:#E3B341;letter-spacing:0.4px'&gt;IRREVERSIBLE DISK LOSS&lt;/span&gt;&lt;br/&gt;&lt;b style='font-size:13px;color:#F5F3FA'&gt;cleanup.py Faults &amp;amp; Recovery&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size:11.5px;color:#C9D6E3'&gt;- DATA LOSS: source README.md:12 @ 19664b0d55c1&lt;br/&gt;  calls it &amp;#x27;organizer&amp;#x27;; permanently unlinks (:28)&lt;br/&gt;- Case-sensitive filter deletes .JPG/.PNG/.PDF&lt;br/&gt;- Unlink error (:27-28): 1st fails -&amp;gt; 0 removed;&lt;br/&gt;  later -&amp;gt; partial deletion (no rollback in code)&lt;br/&gt;- Per-path TOCTOU: scan (:17-22), confirm (:51), :28&lt;br/&gt;- Unmatched broken symlink fails getsize (:22);&lt;br/&gt;  retained broken symlink &amp;amp; unreadable dirs skipped&lt;br/&gt;- Quoted path fails os.path.isdir (:36)&lt;br/&gt;&lt;br/&gt;No rollback in code; backup is an external option.&lt;/span&gt;&lt;br/&gt;&lt;span style='font-size:10.5px;color:#FCD34D;font-family:Consolas,monospace'&gt;cleanup.py:17-28,31,36-57 | README.md:12 @ 19664b0d55c1&lt;/span&gt;" tooltip="folder-cleanup/cleanup.py:17-28,31,36-57 and source README.md:12 at 19664b0d55c1: Complete destructive hazards; code implements no rollback and backup is an external recovery option.">
+          <mxCell parent="Nodes" vertex="1" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=middle;spacingLeft=10;spacingRight=10;spacingTop=4;spacingBottom=4;fillColor=#3B1820;strokeColor=#FB7185;strokeWidth=1.6;fontFamily=Segoe UI,Arial,sans-serif;fontSize=12;fontColor=#FFF1F2;absoluteArcSize=1;arcSize=16;">
+            <mxGeometry x="1340" y="692" width="378" height="340" as="geometry" />
+          </mxCell>
+        </object>
+        <object id="e_t1_slot" label="import random" tooltip="slot-machine/slotmachine.py:1,33: Imports random for random.choices weighted draws.">
+          <mxCell parent="Connections" edge="1" source="m_slot" target="d_rand" style="edgeStyle=orthogonalEdgeStyle;rounded=1;jettySize=auto;orthogonalLoop=1;exitX=0.65;exitY=1.0;exitDx=0;exitDy=0;entryX=0.65;entryY=0.0;entryDx=0;entryDy=0;startArrow=none;endArrow=block;endFill=1;endSize=8;strokeWidth=1.8;strokeColor=#60A5FA;html=1;fontFamily=Segoe UI,Arial,sans-serif;fontSize=11;fontStyle=1;fontColor=#60A5FA;labelBackgroundColor=#111016;">
+            <mxGeometry relative="1" as="geometry" x="-0.2">
+              <mxPoint x="-54" y="0" as="offset" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object id="e_t1_slot_built" label="built-ins" tooltip="slot-machine/slotmachine.py:49-83,111-132: Uses input, int, str.isdigit, print, and Python 3.6+ f-strings.">
+          <mxCell parent="Connections" edge="1" source="m_slot" target="d_built" style="edgeStyle=orthogonalEdgeStyle;rounded=1;jettySize=auto;orthogonalLoop=1;exitX=0.88;exitY=1.0;exitDx=0;exitDy=0;entryX=0.12;entryY=0.0;entryDx=0;entryDy=0;startArrow=none;endArrow=block;endFill=1;endSize=8;strokeWidth=1.8;strokeColor=#F59E0B;html=1;fontFamily=Segoe UI,Arial,sans-serif;fontSize=11;fontStyle=1;fontColor=#F59E0B;labelBackgroundColor=#111016;">
+            <mxGeometry relative="1" as="geometry" x="0.0">
+              <Array as="points">
+                <mxPoint x="467" y="282" />
+                <mxPoint x="585" y="282" />
+              </Array>
+              <mxPoint x="0" y="-12" as="offset" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object id="e_t1_calc" label="built-ins" tooltip="calc/calc.py:2,5,8,22,25,30: Uses built-ins only; zero imports.">
+          <mxCell parent="Connections" edge="1" source="m_calc" target="d_built" style="edgeStyle=orthogonalEdgeStyle;rounded=1;jettySize=auto;orthogonalLoop=1;exitX=0.45;exitY=1.0;exitDx=0;exitDy=0;entryX=0.45;entryY=0.0;entryDx=0;entryDy=0;startArrow=none;endArrow=block;endFill=1;endSize=8;strokeWidth=1.8;strokeColor=#F59E0B;html=1;fontFamily=Segoe UI,Arial,sans-serif;fontSize=11;fontStyle=1;fontColor=#F59E0B;labelBackgroundColor=#111016;">
+            <mxGeometry relative="1" as="geometry" x="0.15">
+              <mxPoint x="-34" y="0" as="offset" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object id="e_t1_conv" label="built-ins" tooltip="weight-conversion/Converter.py:1-9: Uses built-ins only; zero imports.">
+          <mxCell parent="Connections" edge="1" source="m_conv" target="d_built" style="edgeStyle=orthogonalEdgeStyle;rounded=1;jettySize=auto;orthogonalLoop=1;exitX=0.25;exitY=1.0;exitDx=0;exitDy=0;entryX=0.68;entryY=0.0;entryDx=0;entryDy=0;startArrow=none;endArrow=block;endFill=1;endSize=8;strokeWidth=1.8;strokeColor=#F59E0B;html=1;fontFamily=Segoe UI,Arial,sans-serif;fontSize=11;fontStyle=1;fontColor=#F59E0B;labelBackgroundColor=#111016;">
+            <mxGeometry relative="1" as="geometry" x="0.0">
+              <Array as="points">
+                <mxPoint x="1033" y="282" />
+                <mxPoint x="793" y="282" />
+              </Array>
+              <mxPoint x="0" y="-12" as="offset" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object id="e_t1_clean_built" label="built-ins (f-strings / endswith)" tooltip="folder-cleanup/cleanup.py:19,33,37,49,51,53: Uses input, print, f-strings, str.endswith, and str.lower.">
+          <mxCell parent="Connections" edge="1" source="m_clean" target="d_built" style="edgeStyle=orthogonalEdgeStyle;rounded=1;jettySize=auto;orthogonalLoop=1;exitX=0.12;exitY=1.0;exitDx=0;exitDy=0;entryX=0.88;entryY=0.0;entryDx=0;entryDy=0;startArrow=none;endArrow=block;endFill=1;endSize=8;strokeWidth=1.8;strokeColor=#F59E0B;html=1;fontFamily=Segoe UI,Arial,sans-serif;fontSize=11;fontStyle=1;fontColor=#F59E0B;labelBackgroundColor=#111016;">
+            <mxGeometry relative="1" as="geometry" x="0.0">
+              <Array as="points">
+                <mxPoint x="1385" y="314" />
+                <mxPoint x="867" y="314" />
+              </Array>
+              <mxPoint x="0" y="-12" as="offset" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object id="e_t1_clean_os" label="import os" tooltip="folder-cleanup/cleanup.py:1,17-28,36: Uses os for walk, isdir, join, getsize, and remove.">
+          <mxCell parent="Connections" edge="1" source="m_clean" target="d_os" style="edgeStyle=orthogonalEdgeStyle;rounded=1;jettySize=auto;orthogonalLoop=1;exitX=0.42;exitY=1.0;exitDx=0;exitDy=0;entryX=0.75;entryY=0.0;entryDx=0;entryDy=0;startArrow=none;endArrow=block;endFill=1;endSize=8;strokeWidth=1.8;strokeColor=#34D399;html=1;fontFamily=Segoe UI,Arial,sans-serif;fontSize=11;fontStyle=1;fontColor=#34D399;labelBackgroundColor=#111016;">
+            <mxGeometry relative="1" as="geometry" x="0.0">
+              <Array as="points">
+                <mxPoint x="1499" y="346" />
+                <mxPoint x="1219" y="346" />
+              </Array>
+              <mxPoint x="0" y="-12" as="offset" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object id="e_t1_clean_dead" label="unused imports" tooltip="folder-cleanup/cleanup.py:2-3: Imports shutil and pathlib.Path without calling either.">
+          <mxCell parent="Connections" edge="1" source="m_clean" target="d_dead" style="edgeStyle=orthogonalEdgeStyle;rounded=1;jettySize=auto;orthogonalLoop=1;exitX=0.76;exitY=1.0;exitDx=0;exitDy=0;entryX=0.76;entryY=0.0;entryDx=0;entryDy=0;startArrow=none;endArrow=block;endFill=1;endSize=8;dashed=1;dashPattern=6 4;strokeWidth=1.8;strokeColor=#FBBF24;html=1;fontFamily=Segoe UI,Arial,sans-serif;fontSize=11;fontStyle=1;fontColor=#FBBF24;labelBackgroundColor=#111016;">
+            <mxGeometry relative="1" as="geometry" x="-0.1">
+              <mxPoint x="54" y="0" as="offset" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object id="e_m_slot_f" label="spin() retry&lt;br/&gt;trap" tooltip="slot-machine/slotmachine.py:105-113,126-131: spin() affordability loop and outer main() loop cause balance &lt; lines no-exit retry and quit mismatch (before random sampling starts).">
+          <mxCell parent="Connections" edge="1" source="m_slot" target="f_slot" style="edgeStyle=orthogonalEdgeStyle;rounded=1;jettySize=auto;orthogonalLoop=1;exitX=0.0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.0;entryY=0.35;entryDx=0;entryDy=0;startArrow=none;endArrow=block;endFill=1;endSize=8;strokeWidth=1.8;strokeColor=#FB7185;html=1;fontFamily=Segoe UI,Arial,sans-serif;fontSize=11;fontStyle=1;fontColor=#FB7185;labelBackgroundColor=#111016;">
+            <mxGeometry relative="1" as="geometry" x="0.0">
+              <Array as="points">
+                <mxPoint x="64" y="193" />
+                <mxPoint x="64" y="811" />
+              </Array>
+              <mxPoint x="0" y="0" as="offset" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object id="e_t2_slot" label="isdigit / int / input" tooltip="slot-machine/slotmachine.py:50-51,64-65,78-79,128: str.isdigit()/int() raise ValueError on digits int() cannot convert (e.g. '²', whereas '١'/'٢'/'１' parse), and input() raises EOFError/KeyboardInterrupt.">
+          <mxCell parent="Connections" edge="1" source="d_built" target="f_slot" style="edgeStyle=orthogonalEdgeStyle;rounded=1;jettySize=auto;orthogonalLoop=1;exitX=0.15;exitY=1.0;exitDx=0;exitDy=0;entryX=0.65;entryY=0.0;entryDx=0;entryDy=0;startArrow=none;endArrow=block;endFill=1;endSize=8;strokeWidth=1.8;strokeColor=#FB7185;html=1;fontFamily=Segoe UI,Arial,sans-serif;fontSize=11;fontStyle=1;fontColor=#FB7185;labelBackgroundColor=#111016;">
+            <mxGeometry relative="1" as="geometry" x="0.0">
+              <Array as="points">
+                <mxPoint x="596" y="588" />
+                <mxPoint x="382" y="588" />
+              </Array>
+              <mxPoint x="0" y="-12" as="offset" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object id="e_t2_calc" label="float / EOF" tooltip="calc/calc.py:2,8: Built-in float() and input() raise unhandled ValueError/EOFError.">
+          <mxCell parent="Connections" edge="1" source="d_built" target="f_calc" style="edgeStyle=orthogonalEdgeStyle;rounded=1;jettySize=auto;orthogonalLoop=1;exitX=0.5;exitY=1.0;exitDx=0;exitDy=0;entryX=0.5;entryY=0.0;entryDx=0;entryDy=0;startArrow=none;endArrow=block;endFill=1;endSize=8;strokeWidth=1.8;strokeColor=#9E96B8;html=1;fontFamily=Segoe UI,Arial,sans-serif;fontSize=11;fontStyle=1;fontColor=#9E96B8;labelBackgroundColor=#111016;">
+            <mxGeometry relative="1" as="geometry" x="-0.1">
+              <mxPoint x="42" y="0" as="offset" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object id="e_t2_conv" label="silent else / float" tooltip="weight-conversion/Converter.py:4-9: Built-in upper() check silently routes unknown units to else and float() raises ValueError on bad input.">
+          <mxCell parent="Connections" edge="1" source="d_built" target="f_conv" style="edgeStyle=orthogonalEdgeStyle;rounded=1;jettySize=auto;orthogonalLoop=1;exitX=0.85;exitY=1.0;exitDx=0;exitDy=0;entryX=0.5;entryY=0.0;entryDx=0;entryDy=0;startArrow=none;endArrow=block;endFill=1;endSize=8;strokeWidth=1.8;strokeColor=#FBBF24;html=1;fontFamily=Segoe UI,Arial,sans-serif;fontSize=11;fontStyle=1;fontColor=#FBBF24;labelBackgroundColor=#111016;">
+            <mxGeometry relative="1" as="geometry" x="0.0">
+              <Array as="points">
+                <mxPoint x="856" y="616" />
+                <mxPoint x="1126" y="616" />
+              </Array>
+              <mxPoint x="0" y="-12" as="offset" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+        <object id="e_t2_clean" label="unlink / TOCTOU" tooltip="folder-cleanup/cleanup.py:17-28,36-57: os.remove, os.path.getsize, and os.walk expose partial-deletion, unmatched broken-symlink, and per-path TOCTOU faults.">
+          <mxCell parent="Connections" edge="1" source="d_os" target="f_clean" style="edgeStyle=orthogonalEdgeStyle;rounded=1;jettySize=auto;orthogonalLoop=1;exitX=0.75;exitY=1.0;exitDx=0;exitDy=0;entryX=0.35;entryY=0.0;entryDx=0;entryDy=0;startArrow=none;endArrow=block;endFill=1;endSize=8;strokeWidth=1.8;strokeColor=#FB7185;html=1;fontFamily=Segoe UI,Arial,sans-serif;fontSize=11;fontStyle=1;fontColor=#FB7185;labelBackgroundColor=#111016;">
+            <mxGeometry relative="1" as="geometry" x="0.0">
+              <Array as="points">
+                <mxPoint x="1219" y="588" />
+                <mxPoint x="1472" y="588" />
+              </Array>
+              <mxPoint x="0" y="-12" as="offset" />
+            </mxGeometry>
+          </mxCell>
+        </object>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
